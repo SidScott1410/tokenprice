@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-28T13:07:52Z",
+ "checked_at": "2026-11-28T20:58:55Z",
  "models": 476,
  "models_with_spread": 158,
  "providers": 81,
- "read_at": "2026-11-28T13:07:52Z",
+ "read_at": "2026-11-28T20:58:55Z",
  "records": 1900,
  "top_spread_model": "deepseek-v4-1-flash-1017",
  "top_spread_p90_model": "deepseek-v4-1-flash-1017",
