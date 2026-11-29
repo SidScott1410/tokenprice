@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-11-29T10:32:22Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-11-29T19:21:23Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-11-22. Source: [history/](history/).
 
 ## Biggest cuts
@@ -8,20 +8,20 @@ Window starts 2026-11-22. Source: [history/](history/).
 | provider | model | from | to | change |
 |---|---|---|---|---|
 | baidu | deepseek/deepseek-v4-flash-0731 | 4.4 | 0.4532 | -89.7% |
+| baidu | deepseek/deepseek-v4-flash | 0.98 | 0.1098 | -88.8% |
 | baidu | z-ai/glm-5.2 | 14.6 | 1.971 | -86.5% |
-| baidu | deepseek/deepseek-v4-flash | 0.98 | 0.1392 | -85.8% |
 | baidu | deepseek/deepseek-v4.1-flash | 3.9 | 0.6591 | -83.1% |
 | venice | deepseek/deepseek-v4.1-flash-1017 | 19.5 | 3.9 | -80.0% |
+| io-net | nvidia/nemotron-3.5-super-vl | 5.1 | 1.46 | -71.4% |
 | baidu | deepseek/deepseek-v4-pro | 4.6137 | 1.4551 | -68.5% |
 | streamlake | deepseek/deepseek-v4-pro | 4.6138 | 1.4616 | -68.3% |
 | baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 1.2808 | -65.1% |
 | streamlake | deepseek/deepseek-v4-flash | 0.49 | 0.196 | -60.0% |
 | openrouter | ~deepseek/deepseek-v4-flash-latest | 0.9434 | 0.4532 | -52.0% |
-| openrouter | qwen/qwen3.5-9b | 0.85 | 0.412 | -51.5% |
 | openrouter | deepseek/deepseek-v4-flash-vision-exp | 4.4 | 2.156 | -51.0% |
 | baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.5868 | -50.1% |
-| openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 1.95 | -50.0% |
-| deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
+| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 
 ## Biggest rises
 
@@ -43,7 +43,7 @@ Window starts 2026-11-22. Source: [history/](history/).
 | google-ai-studio | google/gemini-2.5-flash-lite | 0.65 | 1.3 | +100.0% |
 | google-ai-studio | google/gemini-2.5-pro | 15.625 | 31.25 | +100.0% |
 
-## New listings (126)
+## New listings (127)
 
 - openrouter: particle-ai/particle-1 at 1.57
 - openrouter: qwen/qwen3.5-27b at 8.06
@@ -76,7 +76,7 @@ Window starts 2026-11-22. Source: [history/](history/).
 - google: openai/gpt-6.2-astra at 128.0
 - google: openai/gpt-6.2-sol at 32.0
 
-## Removed listings (118)
+## Removed listings (120)
 
 - wafer: qwen/qwen3.8-27b
 - river: z-ai/glm-5.3
@@ -116,10 +116,10 @@ Window starts 2026-11-22. Source: [history/](history/).
 | deepseek-v4-flash | 12 | 0.196 | 0.9665 | 1.68 | 8.57x |
 | deepseek-v4-pro | 9 | 1.4616 | 7.28 | 11.553 | 7.9x |
 | mistral-nemo | 5 | 0.0814 | 0.12 | 0.6 | 7.37x |
-| deepseek-v4-flash-0731 | 19 | 0.49 | 0.94 | 3.52 | 7.18x |
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 18.48 | 6.75x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 4 | 0.227 | 0.4105 | 1.32 | 5.81x |
-| gemma-4-31b-it | 14 | 0.763 | 1.215 | 3.75 | 4.91x |
 | gpt-oss-120b | 19 | 0.54 | 1.6 | 2.6 | 4.81x |
+| gemma-4-31b-it | 14 | 0.784 | 1.215 | 3.75 | 4.78x |
+| deepseek-v4-flash-0731 | 19 | 0.49 | 0.94 | 2.2 | 4.49x |
 | mythomax-l2-13b | 2 | 0.41 | 1.105 | 1.8 | 4.39x |
