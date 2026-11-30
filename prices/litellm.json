@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "read_at": "2026-11-30T01:57:57Z",
+  "read_at": "2026-11-30T11:45:16Z",
   "source": "tokenprice",
   "url": "https://github.com/SidScott1410/tokenprice"
  },
@@ -516,7 +516,7 @@
  },
  "openrouter/deepseek/deepseek-v4-pro": {
   "cache_read_input_token_cost": 2e-07,
-  "input_cost_per_token": 8.81228e-07,
+  "input_cost_per_token": 8.88188e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
@@ -539,12 +539,12 @@
   "output_cost_per_token": 5.67e-07
  },
  "openrouter/deepseek/deepseek-v4.1-flash-1017": {
-  "cache_read_input_token_cost": 6e-09,
-  "input_cost_per_token": 3e-07,
+  "cache_read_input_token_cost": 3e-09,
+  "input_cost_per_token": 1.5e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 1.2e-06
+  "output_cost_per_token": 6e-07
  },
  "openrouter/deepseek/deepseek-v4.1-flash-1017:batch": {
   "cache_read_input_token_cost": 2.9e-09,
@@ -912,12 +912,12 @@
   "output_cost_per_token": 5e-08
  },
  "openrouter/google/gemma-4-26b-a4b-it": {
-  "cache_read_input_token_cost": 3.75e-08,
-  "input_cost_per_token": 6.75e-08,
+  "cache_read_input_token_cost": 5e-08,
+  "input_cost_per_token": 9e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 2.25e-07
+  "output_cost_per_token": 3e-07
  },
  "openrouter/google/gemma-4-31b-it": {
   "input_cost_per_token": 2e-07,
@@ -957,14 +957,6 @@
   "max_input_tokens": 131072,
   "mode": "chat",
   "output_cost_per_token": 1.8e-07
- },
- "openrouter/inclusionai/ling-3.0-tiny": {
-  "cache_read_input_token_cost": 3e-09,
-  "input_cost_per_token": 1.5e-08,
-  "litellm_provider": "openrouter",
-  "max_input_tokens": 262144,
-  "mode": "chat",
-  "output_cost_per_token": 4.5e-08
  },
  "openrouter/inclusionai/ling-3.1-flash": {
   "cache_read_input_token_cost": 1.5e-08,
@@ -1567,13 +1559,6 @@
   "max_input_tokens": 262144,
   "mode": "chat",
   "output_cost_per_token": 2.15e-06
- },
- "openrouter/nvidia/nemotron-3.5-content-safety": {
-  "input_cost_per_token": 2e-07,
-  "litellm_provider": "openrouter",
-  "max_input_tokens": 131072,
-  "mode": "chat",
-  "output_cost_per_token": 2e-07
  },
  "openrouter/nvidia/nemotron-3.5-lightning": {
   "cache_read_input_token_cost": 4e-08,
@@ -2654,12 +2639,12 @@
   "output_cost_per_token": 3.6e-06
  },
  "openrouter/qwen/qwen3.5-9b": {
-  "cache_read_input_token_cost": 7.1e-08,
-  "input_cost_per_token": 7.9e-08,
+  "cache_read_input_token_cost": 7.65e-08,
+  "input_cost_per_token": 8.5e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 1.16e-07
+  "output_cost_per_token": 1.25e-07
  },
  "openrouter/qwen/qwen3.5-flash-02-23": {
   "input_cost_per_token": 6.5e-08,
@@ -3303,14 +3288,6 @@
   "mode": "chat",
   "output_cost_per_token": 6.8e-06
  },
- "openrouter/z-ai/glm-5.2:batch": {
-  "cache_read_input_token_cost": 1.09e-07,
-  "input_cost_per_token": 3.22e-07,
-  "litellm_provider": "openrouter",
-  "max_input_tokens": 1048576,
-  "mode": "chat",
-  "output_cost_per_token": 9.89e-07
- },
  "openrouter/z-ai/glm-5.3": {
   "cache_read_input_token_cost": 6.89e-08,
   "input_cost_per_token": 6.99e-08,
@@ -3320,12 +3297,12 @@
   "output_cost_per_token": 1.4e-06
  },
  "openrouter/z-ai/glm-5.3-flash": {
-  "cache_read_input_token_cost": 2e-08,
-  "input_cost_per_token": 1.05e-07,
+  "cache_read_input_token_cost": 3e-08,
+  "input_cost_per_token": 3.56e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 3.4e-07
+  "output_cost_per_token": 8.15e-08
  },
  "openrouter/z-ai/glm-5.3-flash:batch": {
   "cache_read_input_token_cost": 9e-09,
