@@ -526,15 +526,6 @@
      "note": "pass-through",
      "over_list": 1.0,
      "provider": "openrouter"
-    },
-    {
-     "blended_per_m": 160.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "anthropic/claude-opus-4.8",
-     "note": "lab fast tier (documented 2x)",
-     "over_list": 2.0,
-     "provider": "anthropic"
     }
    ]
   },
@@ -691,42 +682,6 @@
      "note": "pass-through",
      "over_list": 1.0,
      "provider": "amazon-bedrock"
-    },
-    {
-     "blended_per_m": 48.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "anthropic/claude-sonnet-4.5",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "anthropic"
-    },
-    {
-     "blended_per_m": 48.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "anthropic/claude-sonnet-4.5",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "azure"
-    },
-    {
-     "blended_per_m": 48.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "anthropic/claude-sonnet-4.5",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "claude-platform-on-aws"
-    },
-    {
-     "blended_per_m": 48.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "anthropic/claude-sonnet-4.5",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google"
     },
     {
      "blended_per_m": 48.0,
@@ -1472,12 +1427,30 @@
    ]
   },
   "gemini-4-argon": {
-   "list_blended_per_m": 32.0,
+   "list_blended_per_m": 64.0,
    "list_provider": "google",
-   "off_list": 0,
+   "off_list": 4,
    "sellers": [
     {
      "blended_per_m": 16.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "google/gemini-4-argon",
+     "note": "discount",
+     "over_list": 0.25,
+     "provider": "google-ai-studio"
+    },
+    {
+     "blended_per_m": 32.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "google/gemini-4-argon",
+     "note": "lab batch / flex tier (documented 0.5x)",
+     "over_list": 0.5,
+     "provider": "google"
+    },
+    {
+     "blended_per_m": 32.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
@@ -1490,26 +1463,8 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google"
-    },
-    {
-     "blended_per_m": 32.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-4-argon",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 32.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-4-argon",
-     "note": "pass-through",
-     "over_list": 1.0,
+     "note": "discount",
+     "over_list": 0.5,
      "provider": "openrouter"
     },
     {
@@ -1517,8 +1472,8 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "lab priority tier (documented 1.8x)",
-     "over_list": 1.8,
+     "note": "discount",
+     "over_list": 0.9,
      "provider": "google"
     },
     {
@@ -1526,19 +1481,37 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "lab priority tier (documented 1.8x)",
-     "over_list": 1.8,
+     "note": "discount",
+     "over_list": 0.9,
      "provider": "google-ai-studio"
     }
    ]
   },
   "gemini-4-carbon": {
-   "list_blended_per_m": 32.0,
+   "list_blended_per_m": 64.0,
    "list_provider": "google",
-   "off_list": 0,
+   "off_list": 4,
    "sellers": [
     {
      "blended_per_m": 16.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "google/gemini-4-carbon",
+     "note": "discount",
+     "over_list": 0.25,
+     "provider": "google-ai-studio"
+    },
+    {
+     "blended_per_m": 32.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "google/gemini-4-carbon",
+     "note": "lab batch / flex tier (documented 0.5x)",
+     "over_list": 0.5,
+     "provider": "google"
+    },
+    {
+     "blended_per_m": 32.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
@@ -1551,26 +1524,8 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google"
-    },
-    {
-     "blended_per_m": 32.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-4-carbon",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 32.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-4-carbon",
-     "note": "pass-through",
-     "over_list": 1.0,
+     "note": "discount",
+     "over_list": 0.5,
      "provider": "openrouter"
     },
     {
@@ -1578,8 +1533,8 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "lab priority tier (documented 1.8x)",
-     "over_list": 1.8,
+     "note": "discount",
+     "over_list": 0.9,
      "provider": "google"
     },
     {
@@ -1587,8 +1542,8 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "lab priority tier (documented 1.8x)",
-     "over_list": 1.8,
+     "note": "discount",
+     "over_list": 0.9,
      "provider": "google-ai-studio"
     }
    ]
@@ -3211,5 +3166,5 @@
    ]
   }
  },
- "read_at": "2026-11-30T11:45:16Z"
+ "read_at": "2026-12-01T02:22:32Z"
 }
