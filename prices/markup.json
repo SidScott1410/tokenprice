@@ -877,49 +877,6 @@
     }
    ]
   },
-  "gemini-2-5-flash": {
-   "list_blended_per_m": 7.8,
-   "list_provider": "google",
-   "off_list": 0,
-   "sellers": [
-    {
-     "blended_per_m": 3.9,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-flash",
-     "note": "lab batch / flex tier (documented 0.5x)",
-     "over_list": 0.5,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 7.8,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-flash",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 7.8,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-flash",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "openrouter"
-    },
-    {
-     "blended_per_m": 14.04,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-flash",
-     "note": "lab priority tier (documented 1.8x)",
-     "over_list": 1.8,
-     "provider": "google-ai-studio"
-    }
-   ]
-  },
   "gemini-2-5-flash-lite": {
    "list_blended_per_m": 1.3,
    "list_provider": "google",
@@ -957,49 +914,6 @@
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-2.5-flash-lite",
-     "note": "lab priority tier (documented 1.8x)",
-     "over_list": 1.8,
-     "provider": "google-ai-studio"
-    }
-   ]
-  },
-  "gemini-2-5-pro": {
-   "list_blended_per_m": 31.25,
-   "list_provider": "google",
-   "off_list": 0,
-   "sellers": [
-    {
-     "blended_per_m": 15.625,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-pro",
-     "note": "lab batch / flex tier (documented 0.5x)",
-     "over_list": 0.5,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 31.25,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-pro",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 31.25,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-pro",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "openrouter"
-    },
-    {
-     "blended_per_m": 56.25,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-2.5-pro",
      "note": "lab priority tier (documented 1.8x)",
      "over_list": 1.8,
      "provider": "google-ai-studio"
@@ -1429,17 +1343,8 @@
   "gemini-4-argon": {
    "list_blended_per_m": 64.0,
    "list_provider": "google",
-   "off_list": 4,
+   "off_list": 0,
    "sellers": [
-    {
-     "blended_per_m": 16.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-4-argon",
-     "note": "discount",
-     "over_list": 0.25,
-     "provider": "google-ai-studio"
-    },
     {
      "blended_per_m": 32.0,
      "comparable": true,
@@ -1447,42 +1352,51 @@
      "model_raw": "google/gemini-4-argon",
      "note": "lab batch / flex tier (documented 0.5x)",
      "over_list": 0.5,
+     "provider": "google-ai-studio"
+    },
+    {
+     "blended_per_m": 64.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "google/gemini-4-argon",
+     "note": "pass-through",
+     "over_list": 1.0,
      "provider": "google"
     },
     {
-     "blended_per_m": 32.0,
+     "blended_per_m": 64.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "lab batch / flex tier (documented 0.5x)",
-     "over_list": 0.5,
+     "note": "pass-through",
+     "over_list": 1.0,
      "provider": "google-ai-studio"
     },
     {
-     "blended_per_m": 32.0,
+     "blended_per_m": 64.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "discount",
-     "over_list": 0.5,
+     "note": "pass-through",
+     "over_list": 1.0,
      "provider": "openrouter"
     },
     {
-     "blended_per_m": 57.6,
+     "blended_per_m": 115.2,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "discount",
-     "over_list": 0.9,
+     "note": "lab priority tier (documented 1.8x)",
+     "over_list": 1.8,
      "provider": "google"
     },
     {
-     "blended_per_m": 57.6,
+     "blended_per_m": 115.2,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-argon",
-     "note": "discount",
-     "over_list": 0.9,
+     "note": "lab priority tier (documented 1.8x)",
+     "over_list": 1.8,
      "provider": "google-ai-studio"
     }
    ]
@@ -1490,17 +1404,8 @@
   "gemini-4-carbon": {
    "list_blended_per_m": 64.0,
    "list_provider": "google",
-   "off_list": 4,
+   "off_list": 0,
    "sellers": [
-    {
-     "blended_per_m": 16.0,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-4-carbon",
-     "note": "discount",
-     "over_list": 0.25,
-     "provider": "google-ai-studio"
-    },
     {
      "blended_per_m": 32.0,
      "comparable": true,
@@ -1508,42 +1413,51 @@
      "model_raw": "google/gemini-4-carbon",
      "note": "lab batch / flex tier (documented 0.5x)",
      "over_list": 0.5,
+     "provider": "google-ai-studio"
+    },
+    {
+     "blended_per_m": 64.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "google/gemini-4-carbon",
+     "note": "pass-through",
+     "over_list": 1.0,
      "provider": "google"
     },
     {
-     "blended_per_m": 32.0,
+     "blended_per_m": 64.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "lab batch / flex tier (documented 0.5x)",
-     "over_list": 0.5,
+     "note": "pass-through",
+     "over_list": 1.0,
      "provider": "google-ai-studio"
     },
     {
-     "blended_per_m": 32.0,
+     "blended_per_m": 64.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "discount",
-     "over_list": 0.5,
+     "note": "pass-through",
+     "over_list": 1.0,
      "provider": "openrouter"
     },
     {
-     "blended_per_m": 57.6,
+     "blended_per_m": 115.2,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "discount",
-     "over_list": 0.9,
+     "note": "lab priority tier (documented 1.8x)",
+     "over_list": 1.8,
      "provider": "google"
     },
     {
-     "blended_per_m": 57.6,
+     "blended_per_m": 115.2,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "google/gemini-4-carbon",
-     "note": "discount",
-     "over_list": 0.9,
+     "note": "lab priority tier (documented 1.8x)",
+     "over_list": 1.8,
      "provider": "google-ai-studio"
     }
    ]
@@ -2420,12 +2334,12 @@
    ]
   },
   "gpt-5-6-sol": {
-   "list_blended_per_m": 64.0,
+   "list_blended_per_m": 95.0,
    "list_provider": "openai",
    "off_list": 0,
    "sellers": [
     {
-     "blended_per_m": 32.0,
+     "blended_per_m": 47.5,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "openai/gpt-5.6-sol",
@@ -2434,7 +2348,7 @@
      "provider": "openai"
     },
     {
-     "blended_per_m": 64.0,
+     "blended_per_m": 95.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "openai/gpt-5.6-sol",
@@ -2443,7 +2357,7 @@
      "provider": "amazon-bedrock"
     },
     {
-     "blended_per_m": 64.0,
+     "blended_per_m": 95.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "openai/gpt-5.6-sol",
@@ -2452,7 +2366,7 @@
      "provider": "azure"
     },
     {
-     "blended_per_m": 64.0,
+     "blended_per_m": 95.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "openai/gpt-5.6-sol",
@@ -2461,7 +2375,7 @@
      "provider": "openai"
     },
     {
-     "blended_per_m": 64.0,
+     "blended_per_m": 95.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "openai/gpt-5.6-sol",
@@ -2470,7 +2384,7 @@
      "provider": "openrouter"
     },
     {
-     "blended_per_m": 128.0,
+     "blended_per_m": 190.0,
      "comparable": true,
      "endpoints": 1,
      "model_raw": "openai/gpt-5.6-sol",
@@ -3166,5 +3080,5 @@
    ]
   }
  },
- "read_at": "2026-12-01T02:22:32Z"
+ "read_at": "2026-12-01T21:19:29Z"
 }
