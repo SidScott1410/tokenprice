@@ -1,7 +1,7 @@
 # Price moves, last 7 days
 
-Generated 2026-12-01T21:19:29Z. Blended = input + 3 x output, USD per M tokens.
-Window starts 2026-11-24. Source: [history/](history/).
+Generated 2026-12-02T17:30:48Z. Blended = input + 3 x output, USD per M tokens.
+Window starts 2026-11-25. Source: [history/](history/).
 
 ## Biggest cuts
 
@@ -11,103 +11,103 @@ Window starts 2026-11-24. Source: [history/](history/).
 | baidu | z-ai/glm-5.2 | 14.6 | 1.971 | -86.5% |
 | baidu | deepseek/deepseek-v4.1-flash | 3.9 | 0.6591 | -83.1% |
 | venice | deepseek/deepseek-v4.1-flash-1017 | 19.5 | 3.9 | -80.0% |
-| io-net | nvidia/nemotron-3.5-super-vl | 7.65 | 1.65 | -78.4% |
-| baidu | deepseek/deepseek-v4-flash | 0.98 | 0.3136 | -68.0% |
-| reka | qwen/qwen3.8-27b | 10.05 | 4.7 | -53.2% |
+| openrouter | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.62 | -68.2% |
+| tenstorrent | deepseek/deepseek-v4.1-flash-1017 | 2.52 | 0.954 | -62.1% |
+| openrouter | ~deepseek/deepseek-flash-latest | 1.536 | 0.62 | -59.6% |
+| baidu | deepseek/deepseek-v4-pro | 11.83 | 5.3472 | -54.8% |
 | openrouter | ~deepseek/deepseek-v4-flash-latest | 0.947 | 0.4532 | -52.1% |
-| doubleword | z-ai/glm-5.3 | 16.25 | 7.8 | -52.0% |
-| openrouter | deepseek/deepseek-v4-flash-vision-exp | 4.4 | 2.156 | -51.0% |
-| baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.5868 | -50.1% |
+| baidu | deepseek/deepseek-v4-flash | 0.98 | 0.489 | -50.1% |
+| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.76 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.17 | -50.0% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
-| deepseek | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 1.95 | -50.0% |
-| alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.87 | -46.9% |
-| baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 1.9634 | -46.5% |
 
 ## Biggest rises
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| google-ai-studio | google/gemini-4-argon | 16.0 | 115.2 | +620.0% |
-| google-ai-studio | google/gemini-4-carbon | 16.0 | 115.2 | +620.0% |
-| openai | openai/gpt-5.6-sol | 32.0 | 190.0 | +493.8% |
-| openai | openai/gpt-5.6-sol-pro | 32.0 | 190.0 | +493.8% |
+| google-ai-studio | google/gemini-4-argon | 16.0 | 64.0 | +300.0% |
+| google-ai-studio | google/gemini-4-carbon | 16.0 | 64.0 | +300.0% |
 | openai | openai/gpt-6-astra | 80.0 | 320.0 | +300.0% |
 | openai | openai/gpt-6-astra-pro | 80.0 | 320.0 | +300.0% |
 | openai | openai/gpt-6.1-sol | 16.0 | 64.0 | +300.0% |
 | openai | openai/gpt-6.1-sol-pro | 16.0 | 64.0 | +300.0% |
-| google | google/gemini-4-argon | 32.0 | 115.2 | +260.0% |
-| google | google/gemini-4-carbon | 32.0 | 115.2 | +260.0% |
-| openrouter | xiaomi/mimo-v2.6-flash-mopd | 1.41 | 3.5 | +148.2% |
-| featherless | xiaomi/mimo-v2.6-flash-mopd | 1.41 | 3.5 | +148.2% |
+| openrouter | ~z-ai/glm-latest | 4.0298 | 13.2 | +227.6% |
+| openai | openai/gpt-5.6-sol | 32.0 | 95.0 | +196.9% |
+| openai | openai/gpt-5.6-sol-pro | 32.0 | 95.0 | +196.9% |
 | featherless | deepseek/deepseek-v3.2 | 1.494 | 3.42 | +128.9% |
 | fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 3.9 | +100.0% |
+| google-ai-studio | google/gemini-2.5-flash | 3.9 | 7.8 | +100.0% |
+| google-ai-studio | google/gemini-2.5-flash-lite | 0.65 | 1.3 | +100.0% |
+| google-ai-studio | google/gemini-2.5-pro | 15.625 | 31.25 | +100.0% |
 
-## New listings (167)
+## New listings (144)
 
-- openrouter: ~z-ai/glm-flash-latest at 0.2801
-- openrouter: thinkingmachines/inkling at 13.15
-- openrouter: meta-llama/llama-3.1-8b-instruct at 0.29
-- mancer-2: deepseek/deepseek-v4-flash at 1.68
-- pearl-research: deepseek/deepseek-v4-pro-0813 at 11.0
-- mancer-2: deepseek/deepseek-v4.1-flash at 2.4625
-- digitalocean: deepseek/deepseek-v4.1-flash at 2.925
-- nebius: deepseek/deepseek-v4.1-flash at 3.12
-- digitalocean: deepseek/deepseek-v4.1-flash-1017 at 2.535
-- google: deepseek/deepseek-v4.1-flash-1017 at 3.9
-- io-net: mistralai/mistral-nemo at 0.0814
-- pareto-inference: moonshotai/kimi-k3.1-pro at 22.4
-- google: openai/gpt-6.1-terra at 16.0
-- google: openai/gpt-6.2-astra at 128.0
-- google: openai/gpt-6.2-sol at 32.0
-- deepinfra: radixark/daisyrose-27b at 5.775
-- deepinfra: tencent/hy4-flash at 0.913
-- primalabs: tencent/hy4-flash at 0.913
-- modal: thinkingmachines/inkling at 16.2
-- relace: z-ai/glm-5.3-flash at 0.2801
-- pareto-inference: z-ai/glm-5.3-flash at 0.4125
-- primeintellect: z-ai/glm-5.3-flash at 0.8025
-- openrouter: inclusionai/ling-3.1-flash at 0.75
-- openrouter: stepfun/step-3.7-flash at 3.65
-- cloudflare: deepseek/deepseek-v4.1-flash-1017 at 0.975
-- ant-digital: inclusionai/ling-3.0-flash at 0.21
-- kt: moonshotai/kimi-k3 at 27.25
-- alibaba: moonshotai/kimi-k3 at 55.2
-- kt: nvidia/nemotron-3-ultra-550b-a55b at 6.25
-- wafer: qwen/qwen3.8-27b at 5.94
+- openrouter: upstage/solar-mini-4-5 at 0.13
+- openrouter: upstage/solar-pro-4-contributor at 1.17
+- wafer: deepseek/deepseek-v4-flash at 0.63
+- featherless: deepseek/deepseek-v4-flash at 0.98
+- coreweave: deepseek/deepseek-v4.1-flash at 1.9
+- featherless: deepseek/deepseek-v4.1-flash at 3.9
+- featherless: deepseek/deepseek-v4.1-flash-1017 at 2.925
+- google: openai/gpt-6-luna at 1.6
+- featherless: qwen/qwen3.8-flash at 1.65
+- fireworks: tencent/hy4-flash at 0.913
+- upstage: upstage/solar-mini-4-5 at 0.13
+- upstage: upstage/solar-pro-4-contributor at 1.17
+- openrouter: z-ai/glm-4.7-flash at 1.2605
+- openrouter: z-ai/glm-4.6v at 3.0
+- featherless: deepseek/deepseek-chat-v3-0324 at 8.875
+- relace: thinkingmachines/inkling-2-mini at 0.975
+- openrouter: mistralai/mistral-small-2603:batch at 0.975
+- openrouter: qwen/qwen3.5-397b-a17b at 11.3
+- openrouter: mistralai/ministral-8b-2512:batch at 0.3
+- openrouter: mistralai/mistral-large-2512:batch at 2.5
+- openrouter: mistralai/codestral-2508:batch at 1.5
+- openrouter: tngtech/deepseek-r1t2-chimera at 8.875
+- ambient: google/gemma-4-26b-a4b-it at 0.937
+- makora: minimax/minimax-m3.1-flash at 1.95
+- mistral: mistralai/codestral-2508:batch at 1.5
+- mistral: mistralai/ministral-8b-2512:batch at 0.3
+- mistral: mistralai/mistral-large-2512:batch at 2.5
+- mistral: mistralai/mistral-small-2603:batch at 0.975
+- featherless: stepfun/step-5-preview at 9.1
+- featherless: tngtech/deepseek-r1t2-chimera at 8.875
 
-## Removed listings (169)
+## Removed listings (127)
 
-- openrouter: thinkingmachines/inkling
-- openrouter: xiaomi/mimo-v2.5-pro
-- digitalocean: deepseek/deepseek-v3.2
-- digitalocean: deepseek/deepseek-v4-pro
-- io-net: google/gemma-4-26b-a4b-it
-- io-net: mistralai/mistral-nemo
-- io-net: moonshotai/kimi-k3
-- darkbloom: openai/gpt-oss-20b
-- venice: qwen/qwen3.8-27b
-- deepinfra: radixark/daisyrose-27b
-- digitalocean: xiaomi/mimo-v2.5-pro
-- openrouter: stepfun/step-3.7-flash
-- openrouter: moonshotai/kimi-k2-thinking
-- openrouter: moonshotai/kimi-k2-0905
-- openrouter: moonshotai/kimi-k2
-- primeintellect: deepseek/deepseek-v4-flash-0731
-- novita: inclusionai/ling-3.0-flash
-- novita: inclusionai/ling-3.1-flash
-- streamlake: minimax/minimax-m3.1-flash
-- novita: moonshotai/kimi-k2
-- novita: moonshotai/kimi-k2-0905
-- novita: moonshotai/kimi-k2-thinking
-- novita: moonshotai/kimi-k2.5
-- baidu: moonshotai/kimi-k2.6
-- novita: moonshotai/kimi-k2.7-code
-- novita: qwen/qwen3.5-27b
-- novita: qwen/qwen3.8-27b
-- novita: stepfun/step-3.7-flash
-- novita: tencent/hy3
-- novita: tencent/hy4-preview
+- primalabs: tencent/hy4-flash
+- openrouter: z-ai/glm-4.7-flash
+- novita: moonshotai/kimi-k2.6
+- novita: z-ai/glm-4.5-air
+- novita: z-ai/glm-4.5v
+- novita: z-ai/glm-4.6v
+- novita: z-ai/glm-4.7-flash
+- openrouter: unbiased/pareto-26.10
+- openrouter: ~unbiased/pareto-latest
+- openrouter: unbiased/pareto-26.9
+- openrouter: unbiased/pareto-26.10-preview
+- ambient: qwen/qwen3.6-35b-a3b
+- featherless: stepfun/step-5-preview
+- unbiased: unbiased/pareto-26.10
+- unbiased: unbiased/pareto-26.10-preview
+- unbiased: unbiased/pareto-26.9
+- ambient: z-ai/glm-5.2
+- novita: deepseek/deepseek-v4.1-flash
+- ambient: google/gemma-4-26b-a4b-it
+- makora: minimax/minimax-m3.1-flash
+- openrouter: z-ai/glm-4.6
+- krea: deepseek/deepseek-v4.1-flash-1017
+- novita: google/gemma-4-26b-a4b-it
+- novita: google/gemma-4-31b-it
+- relace: thinkingmachines/inkling-2-mini
+- novita: z-ai/glm-4.6
+- novita: z-ai/glm-5
+- novita: z-ai/glm-5.1
+- featherless: z-ai/glm-5.2
+- krea: z-ai/glm-5.3
 
 ## Widest pack spread right now (p90 / p10 across providers)
 
@@ -122,4 +122,4 @@ Window starts 2026-11-24. Source: [history/](history/).
 | mythomax-l2-13b | 2 | 0.41 | 1.105 | 1.8 | 4.39x |
 | inkling-2-mini | 4 | 0.3412 | 0.7312 | 1.47 | 4.31x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| deepseek-v4-1-flash-1017 | 43 | 0.96 | 2.07 | 3.9 | 4.06x |
+| qwen3-5-9b | 6 | 0.209 | 0.495 | 0.85 | 4.07x |
