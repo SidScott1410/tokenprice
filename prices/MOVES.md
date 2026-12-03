@@ -1,27 +1,27 @@
 # Price moves, last 7 days
 
-Generated 2026-12-02T17:30:48Z. Blended = input + 3 x output, USD per M tokens.
-Window starts 2026-11-25. Source: [history/](history/).
+Generated 2026-12-03T19:34:46Z. Blended = input + 3 x output, USD per M tokens.
+Window starts 2026-11-26. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| baidu | deepseek/deepseek-v4-flash-0731 | 4.4 | 0.4532 | -89.7% |
-| baidu | z-ai/glm-5.2 | 14.6 | 1.971 | -86.5% |
-| baidu | deepseek/deepseek-v4.1-flash | 3.9 | 0.6591 | -83.1% |
+| baidu | deepseek/deepseek-v4-flash-0731 | 4.4 | 0.4488 | -89.8% |
+| openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 0.62 | -84.1% |
+| baidu | deepseek/deepseek-v4.1-flash | 3.9 | 0.6552 | -83.2% |
 | venice | deepseek/deepseek-v4.1-flash-1017 | 19.5 | 3.9 | -80.0% |
-| openrouter | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.62 | -68.2% |
-| tenstorrent | deepseek/deepseek-v4.1-flash-1017 | 2.52 | 0.954 | -62.1% |
-| openrouter | ~deepseek/deepseek-flash-latest | 1.536 | 0.62 | -59.6% |
-| baidu | deepseek/deepseek-v4-pro | 11.83 | 5.3472 | -54.8% |
-| openrouter | ~deepseek/deepseek-v4-flash-latest | 0.947 | 0.4532 | -52.1% |
+| featherless | xiaomi/mimo-v2.6-flash | 1.59 | 0.6625 | -58.3% |
+| baidu | deepseek/deepseek-v4-pro | 11.83 | 5.0041 | -57.7% |
+| openrouter | ~deepseek/deepseek-v4-flash-latest | 0.947 | 0.4488 | -52.6% |
 | baidu | deepseek/deepseek-v4-flash | 0.98 | 0.489 | -50.1% |
-| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
 | alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.76 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.17 | -50.0% |
+| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
+| pareto-inference | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.975 | -50.0% |
+| deepseek | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 1.95 | -50.0% |
 
 ## Biggest rises
 
@@ -36,36 +36,21 @@ Window starts 2026-11-25. Source: [history/](history/).
 | openrouter | ~z-ai/glm-latest | 4.0298 | 13.2 | +227.6% |
 | openai | openai/gpt-5.6-sol | 32.0 | 95.0 | +196.9% |
 | openai | openai/gpt-5.6-sol-pro | 32.0 | 95.0 | +196.9% |
-| featherless | deepseek/deepseek-v3.2 | 1.494 | 3.42 | +128.9% |
 | fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 3.9 | +100.0% |
 | google-ai-studio | google/gemini-2.5-flash | 3.9 | 7.8 | +100.0% |
 | google-ai-studio | google/gemini-2.5-flash-lite | 0.65 | 1.3 | +100.0% |
 | google-ai-studio | google/gemini-2.5-pro | 15.625 | 31.25 | +100.0% |
+| google-ai-studio | google/gemini-2.5-pro-preview | 15.625 | 31.25 | +100.0% |
 
-## New listings (144)
+## New listings (161)
 
-- openrouter: upstage/solar-mini-4-5 at 0.13
-- openrouter: upstage/solar-pro-4-contributor at 1.17
-- wafer: deepseek/deepseek-v4-flash at 0.63
-- featherless: deepseek/deepseek-v4-flash at 0.98
-- coreweave: deepseek/deepseek-v4.1-flash at 1.9
-- featherless: deepseek/deepseek-v4.1-flash at 3.9
-- featherless: deepseek/deepseek-v4.1-flash-1017 at 2.925
-- google: openai/gpt-6-luna at 1.6
-- featherless: qwen/qwen3.8-flash at 1.65
-- fireworks: tencent/hy4-flash at 0.913
-- upstage: upstage/solar-mini-4-5 at 0.13
-- upstage: upstage/solar-pro-4-contributor at 1.17
-- openrouter: z-ai/glm-4.7-flash at 1.2605
-- openrouter: z-ai/glm-4.6v at 3.0
-- featherless: deepseek/deepseek-chat-v3-0324 at 8.875
-- relace: thinkingmachines/inkling-2-mini at 0.975
 - openrouter: mistralai/mistral-small-2603:batch at 0.975
 - openrouter: qwen/qwen3.5-397b-a17b at 11.3
 - openrouter: mistralai/ministral-8b-2512:batch at 0.3
 - openrouter: mistralai/mistral-large-2512:batch at 2.5
 - openrouter: mistralai/codestral-2508:batch at 1.5
+- openrouter: z-ai/glm-4.5-air at 3.5
 - openrouter: tngtech/deepseek-r1t2-chimera at 8.875
 - ambient: google/gemma-4-26b-a4b-it at 0.937
 - makora: minimax/minimax-m3.1-flash at 1.95
@@ -75,16 +60,24 @@ Window starts 2026-11-25. Source: [history/](history/).
 - mistral: mistralai/mistral-small-2603:batch at 0.975
 - featherless: stepfun/step-5-preview at 9.1
 - featherless: tngtech/deepseek-r1t2-chimera at 8.875
+- crusoe: z-ai/glm-5.3 at 12.41
+- crusoe: z-ai/glm-5.3-flash at 1.32
+- openrouter: qwen/qwen3.8-27b at 5.94
+- digitalocean: z-ai/glm-5.3-flash at 1.2375
+- openrouter: inclusionai/lingsante-3.1-air-vl at 0.6
+- openrouter: z-ai/glm-4.6 at 6.5
+- openrouter: moonshotai/kimi-k2-0905 at 8.1
+- openrouter: moonshotai/kimi-k2 at 7.47
+- novita: deepseek/deepseek-v4.1-flash at 1.95
+- deepinfra: inclusionai/lingsante-3.1-air-vl at 0.6
+- novita: moonshotai/kimi-k2 at 7.47
+- novita: moonshotai/kimi-k2-0905 at 8.1
+- reka: moonshotai/kimi-k3.1-pro at 32.0
+- reka: qwen/qwen3.6-27b at 10.05
+- relace: z-ai/glm-5.2 at 7.8369
 
-## Removed listings (127)
+## Removed listings (150)
 
-- primalabs: tencent/hy4-flash
-- openrouter: z-ai/glm-4.7-flash
-- novita: moonshotai/kimi-k2.6
-- novita: z-ai/glm-4.5-air
-- novita: z-ai/glm-4.5v
-- novita: z-ai/glm-4.6v
-- novita: z-ai/glm-4.7-flash
 - openrouter: unbiased/pareto-26.10
 - openrouter: ~unbiased/pareto-latest
 - openrouter: unbiased/pareto-26.9
@@ -108,6 +101,13 @@ Window starts 2026-11-25. Source: [history/](history/).
 - novita: z-ai/glm-5.1
 - featherless: z-ai/glm-5.2
 - krea: z-ai/glm-5.3
+- openrouter: qwen/qwen3.8-2.4t-a95b
+- siliconflow: deepseek/deepseek-v4-flash-vision-exp
+- ant-digital: deepseek/deepseek-v4.1-flash-1017
+- siliconflow: qwen/qwen3.5-122b-a10b
+- siliconflow: qwen/qwen3.8-2.4t-a95b
+- openrouter: qwen/qwen3-235b-a22b-thinking-2507
+- featherless: minimax/minimax-m3
 
 ## Widest pack spread right now (p90 / p10 across providers)
 
@@ -118,8 +118,8 @@ Window starts 2026-11-25. Source: [history/](history/).
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | gpt-oss-120b | 19 | 0.54 | 1.6 | 2.6 | 4.81x |
-| deepseek-v4-flash-0731 | 19 | 0.49 | 0.98 | 2.2 | 4.49x |
 | mythomax-l2-13b | 2 | 0.41 | 1.105 | 1.8 | 4.39x |
 | inkling-2-mini | 4 | 0.3412 | 0.7312 | 1.47 | 4.31x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| qwen3-5-9b | 6 | 0.209 | 0.495 | 0.85 | 4.07x |
+| deepseek-v4-1-flash-1017 | 42 | 0.954 | 1.9742 | 3.9 | 4.09x |
+| qwen3-5-9b | 6 | 0.217 | 0.495 | 0.85 | 3.92x |

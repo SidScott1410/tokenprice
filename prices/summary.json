@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-02T17:30:48Z",
- "models": 464,
- "models_with_spread": 156,
- "providers": 81,
- "read_at": "2026-12-02T17:30:48Z",
- "records": 1851,
- "top_spread_model": "deepseek-v4-flash-0731",
- "top_spread_p90_model": "glm-5-2",
- "top_spread_p90_ratio": 7.41,
- "top_spread_ratio": 9.71
+ "checked_at": "2026-12-03T19:34:46Z",
+ "models": 465,
+ "models_with_spread": 155,
+ "providers": 80,
+ "read_at": "2026-12-03T19:34:46Z",
+ "records": 1839,
+ "top_spread_model": "deepseek-v4-pro-0813",
+ "top_spread_p90_model": "deepseek-v4-pro-0813",
+ "top_spread_p90_ratio": 10.23,
+ "top_spread_ratio": 12.5
 }
