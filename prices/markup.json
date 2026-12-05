@@ -260,6 +260,54 @@
     }
    ]
   },
+  "claude-mythos-5": {
+   "list_blended_per_m": 160.0,
+   "list_provider": "anthropic",
+   "off_list": 0,
+   "sellers": [
+    {
+     "blended_per_m": 160.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "anthropic/claude-mythos-5",
+     "note": "pass-through",
+     "over_list": 1.0,
+     "provider": "openrouter"
+    }
+   ]
+  },
+  "claude-mythos-5-1": {
+   "list_blended_per_m": 160.0,
+   "list_provider": "anthropic",
+   "off_list": 0,
+   "sellers": [
+    {
+     "blended_per_m": 160.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "anthropic/claude-mythos-5.1",
+     "note": "pass-through",
+     "over_list": 1.0,
+     "provider": "openrouter"
+    }
+   ]
+  },
+  "claude-mythos-5-2": {
+   "list_blended_per_m": 128.0,
+   "list_provider": "anthropic",
+   "off_list": 0,
+   "sellers": [
+    {
+     "blended_per_m": 128.0,
+     "comparable": true,
+     "endpoints": 1,
+     "model_raw": "anthropic/claude-mythos-5.2",
+     "note": "pass-through",
+     "over_list": 1.0,
+     "provider": "openrouter"
+    }
+   ]
+  },
   "claude-opus-4-1": {
    "list_blended_per_m": 240.0,
    "list_provider": "anthropic",
@@ -3080,5 +3128,5 @@
    ]
   }
  },
- "read_at": "2026-12-04T19:44:52Z"
+ "read_at": "2026-12-05T02:29:01Z"
 }
