@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-05T02:29:01Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-05T12:06:13Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-11-28. Source: [history/](history/).
 
 ## Biggest cuts
@@ -21,7 +21,7 @@ Window starts 2026-11-28. Source: [history/](history/).
 | reka | z-ai/glm-5.3 | 14.6 | 9.75 | -33.2% |
 | tenstorrent | qwen/qwen3.8-27b | 6.3 | 4.33 | -31.3% |
 | streamlake | deepseek/deepseek-v4.1-flash-1017 | 1.365 | 0.975 | -28.6% |
-| openrouter | google/gemma-4-26b-a4b-it | 0.99 | 0.7425 | -25.0% |
+| baidu | deepseek/deepseek-v4-pro | 2.8037 | 2.0348 | -27.4% |
 
 ## Biggest rises
 
@@ -36,14 +36,14 @@ Window starts 2026-11-28. Source: [history/](history/).
 | openrouter | ~z-ai/glm-latest | 4.0298 | 13.2 | +227.6% |
 | openai | openai/gpt-5.6-sol | 32.0 | 95.0 | +196.9% |
 | openai | openai/gpt-5.6-sol-pro | 32.0 | 95.0 | +196.9% |
-| primeintellect | google/gemma-4-26b-a4b-it | 0.534 | 1.18 | +121.0% |
-| primeintellect | qwen/qwen3.5-9b | 0.209 | 0.449 | +114.8% |
+| primeintellect | qwen/qwen3.5-9b | 0.209 | 0.46 | +120.1% |
 | fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 3.9 | +100.0% |
 | google-ai-studio | google/gemini-2.5-flash | 3.9 | 7.8 | +100.0% |
 | google-ai-studio | google/gemini-2.5-flash-lite | 0.65 | 1.3 | +100.0% |
+| google-ai-studio | google/gemini-2.5-pro | 15.625 | 31.25 | +100.0% |
 
-## New listings (153)
+## New listings (156)
 
 - venice: nvidia/nemotron-3.5-lightning at 0.975
 - openrouter: ~moonshotai/kimi-latest at 37.0135
@@ -76,7 +76,7 @@ Window starts 2026-11-28. Source: [history/](history/).
 - openrouter: ~deepseek/deepseek-flash-latest at 0.62
 - openrouter: moonshotai/kimi-k2.7-code at 11.13
 
-## Removed listings (144)
+## Removed listings (147)
 
 - tenstorrent: z-ai/glm-5.3-flash
 - io-net: moonshotai/kimi-k3.1-pro
@@ -119,7 +119,7 @@ Window starts 2026-11-28. Source: [history/](history/).
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | deepseek-v4-1-flash-1017 | 42 | 0.855 | 2.18 | 3.9 | 4.56x |
 | gpt-oss-120b | 18 | 0.54 | 1.46 | 2.46 | 4.56x |
+| qwen3-5-9b | 6 | 0.188 | 0.495 | 0.85 | 4.52x |
+| deepseek-v4-flash | 10 | 0.3606 | 0.9665 | 1.57 | 4.35x |
 | inkling-2-mini | 4 | 0.3412 | 0.7312 | 1.47 | 4.31x |
 | deepseek-v4-flash-0731 | 17 | 0.82 | 0.94 | 3.52 | 4.29x |
-| gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
