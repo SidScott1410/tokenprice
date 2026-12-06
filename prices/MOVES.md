@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-06T02:23:17Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-06T12:03:40Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-11-29. Source: [history/](history/).
 
 ## Biggest cuts
@@ -13,15 +13,15 @@ Window starts 2026-11-29. Source: [history/](history/).
 | openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 0.62 | -84.1% |
 | baidu | deepseek/deepseek-v4.1-flash | 3.9 | 0.6513 | -83.3% |
 | primeintellect | openai/gpt-oss-120b | 2.347 | 0.78 | -66.8% |
+| streamlake | deepseek/deepseek-v4-flash | 0.588 | 0.2078 | -64.7% |
 | openrouter | openai/gpt-oss-20b | 0.975 | 0.42 | -56.9% |
-| streamlake | deepseek/deepseek-v4-flash | 0.588 | 0.2548 | -56.7% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
 | pareto-inference | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.975 | -50.0% |
 | deepseek | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 1.95 | -50.0% |
 | modal | deepseek/deepseek-v4.1-flash-1017 | 6.5 | 3.25 | -50.0% |
 | streamlake | z-ai/glm-5.2 | 5.7933 | 2.92 | -49.6% |
+| openrouter | deepseek/deepseek-v3.2 | 2.659 | 1.54 | -42.1% |
 | primeintellect | deepseek/deepseek-v4.1-flash-1017 | 3.714 | 2.294 | -38.2% |
-| baidu | z-ai/glm-5.1 | 14.6 | 9.3732 | -35.8% |
 
 ## Biggest rises
 
@@ -37,11 +37,11 @@ Window starts 2026-11-29. Source: [history/](history/).
 | openrouter | ~z-ai/glm-latest | 4.0298 | 13.2 | +227.6% |
 | openai | openai/gpt-5.6-sol | 32.0 | 95.0 | +196.9% |
 | openai | openai/gpt-5.6-sol-pro | 32.0 | 95.0 | +196.9% |
-| crusoe | deepseek/deepseek-v4.1-flash | 2.8397 | 7.78 | +174.0% |
 | primeintellect | qwen/qwen3.5-9b | 0.209 | 0.449 | +114.8% |
 | fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 3.9 | +100.0% |
 | google-ai-studio | google/gemini-2.5-flash | 3.9 | 7.8 | +100.0% |
+| google-ai-studio | google/gemini-2.5-flash-lite | 0.65 | 1.3 | +100.0% |
 
 ## New listings (157)
 
@@ -76,7 +76,7 @@ Window starts 2026-11-29. Source: [history/](history/).
 - io-net: google/gemma-4-26b-a4b-it at 0.862
 - featherless: inclusionai/ling-3.2-air at 3.5
 
-## Removed listings (164)
+## Removed listings (166)
 
 - openrouter: moonshotai/kimi-k2
 - io-net: mistralai/mistral-nemo
@@ -113,13 +113,13 @@ Window starts 2026-11-29. Source: [history/](history/).
 
 | model | providers | p10 | median | p90 | p90/p10 |
 |---|---|---|---|---|---|
+| deepseek-v4-flash | 10 | 0.2078 | 0.9665 | 1.57 | 7.56x |
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 18.48 | 6.75x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
-| deepseek-v4-flash | 10 | 0.2597 | 0.9665 | 1.57 | 6.05x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| gemma-4-31b-it | 14 | 0.738 | 1.1535 | 3.75 | 5.08x |
-| deepseek-v4-1-flash-1017 | 41 | 0.81 | 2.07 | 3.9 | 4.81x |
+| gemma-4-31b-it | 15 | 0.738 | 1.145 | 3.75 | 5.08x |
+| deepseek-v4-1-flash-1017 | 40 | 0.855 | 2.0275 | 3.9 | 4.56x |
 | gpt-oss-120b | 18 | 0.54 | 1.46 | 2.46 | 4.56x |
-| inkling-2-mini | 5 | 0.3412 | 0.975 | 1.47 | 4.31x |
 | deepseek-v4-flash-0731 | 17 | 0.82 | 0.94 | 3.52 | 4.29x |
-| qwen3-5-9b | 6 | 0.199 | 0.495 | 0.85 | 4.27x |
+| gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| qwen3-5-9b | 6 | 0.21 | 0.495 | 0.85 | 4.05x |
