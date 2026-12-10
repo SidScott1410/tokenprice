@@ -1632,31 +1632,6 @@
     }
    ]
   },
-  "gemini-omni-1-1-flash": {
-   "list_blended_per_m": 28.5,
-   "list_provider": "google",
-   "off_list": 0,
-   "sellers": [
-    {
-     "blended_per_m": 28.5,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-omni-1.1-flash",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "google-ai-studio"
-    },
-    {
-     "blended_per_m": 28.5,
-     "comparable": true,
-     "endpoints": 1,
-     "model_raw": "google/gemini-omni-1.1-flash",
-     "note": "pass-through",
-     "over_list": 1.0,
-     "provider": "openrouter"
-    }
-   ]
-  },
   "gemini-omni-1-2-flash": {
    "list_blended_per_m": 28.5,
    "list_provider": "google",
@@ -3128,5 +3103,5 @@
    ]
   }
  },
- "read_at": "2026-12-10T05:45:11Z"
+ "read_at": "2026-12-10T22:56:37Z"
 }
