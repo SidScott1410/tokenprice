@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-10T22:56:37Z",
- "models": 469,
+ "checked_at": "2026-12-11T12:04:29Z",
+ "models": 468,
  "models_with_spread": 155,
- "providers": 80,
- "read_at": "2026-12-10T22:56:37Z",
- "records": 1855,
- "top_spread_model": "glm-5-3",
- "top_spread_p90_model": "glm-5-3",
- "top_spread_p90_ratio": 12.7,
- "top_spread_ratio": 15.23
+ "providers": 79,
+ "read_at": "2026-12-11T12:04:29Z",
+ "records": 1856,
+ "top_spread_model": "glm-5-3-flash",
+ "top_spread_p90_model": "mimo-v2-6-pro",
+ "top_spread_p90_ratio": 6.75,
+ "top_spread_ratio": 9.14
 }
