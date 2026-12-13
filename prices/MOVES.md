@@ -1,27 +1,27 @@
 # Price moves, last 7 days
 
-Generated 2026-12-12T22:20:17Z. Blended = input + 3 x output, USD per M tokens.
-Window starts 2026-12-05. Source: [history/](history/).
+Generated 2026-12-13T10:00:19Z. Blended = input + 3 x output, USD per M tokens.
+Window starts 2026-12-06. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
+| baidu | deepseek/deepseek-v4-pro | 11.83 | 1.4551 | -87.7% |
+| baidu | deepseek/deepseek-v4.1-flash | 3.9 | 0.6474 | -83.4% |
 | streamlake | deepseek/deepseek-v4-pro | 5.7721 | 1.4616 | -74.7% |
 | baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 1.046 | -71.5% |
-| baidu | deepseek/deepseek-v4.1-flash | 3.9 | 1.3377 | -65.7% |
 | crusoe | deepseek/deepseek-v4.1-flash | 7.78 | 2.8397 | -63.5% |
 | crusoe | deepseek/deepseek-v4.1-flash-1017 | 7.78 | 2.8397 | -63.5% |
-| baidu | deepseek/deepseek-v4-pro | 3.8802 | 1.4551 | -62.5% |
+| baidu | z-ai/glm-5.2 | 14.6 | 5.694 | -61.0% |
 | openrouter | ~deepseek/deepseek-pro-latest | 13.5 | 5.4912 | -59.3% |
 | baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.4912 | -58.4% |
-| alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.1016 | -52.9% |
+| openrouter | deepseek/deepseek-v4.1-flash | 1.49 | 0.6474 | -56.6% |
 | openrouter | deepseek/deepseek-v4-pro-0813 | 13.5 | 6.55 | -51.5% |
 | relace | deepseek/deepseek-v4-pro-0813 | 13.5 | 6.55 | -51.5% |
 | openrouter | tencent/hy4 | 8.337 | 4.1685 | -50.0% |
-| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
-| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
-| minimax | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
+| pareto-inference | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.975 | -50.0% |
 
 ## Biggest rises
 
@@ -33,38 +33,23 @@ Window starts 2026-12-05. Source: [history/](history/).
 | openai | openai/gpt-6.1-sol-pro | 16.0 | 64.0 | +300.0% |
 | relace | z-ai/glm-5.3 | 1.15 | 4.0298 | +250.4% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 5.85 | +200.0% |
-| baidu | z-ai/glm-5.2 | 1.971 | 5.694 | +188.9% |
 | openrouter | z-ai/glm-5.3-flash | 0.2801 | 0.794 | +183.5% |
 | openrouter | deepseek/deepseek-v4.1-flash-1017 | 0.795 | 1.95 | +145.3% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.3218 | 0.78 | +142.4% |
 | relace | deepseek/deepseek-v4.1-flash | 1.07 | 2.54 | +137.4% |
-| primeintellect | qwen/qwen3.6-35b-a3b | 1.31 | 2.751 | +110.0% |
+| primeintellect | qwen/qwen3.5-9b | 0.199 | 0.46 | +131.2% |
 | fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 | google-ai-studio | google/gemini-2.5-flash-lite | 0.65 | 1.3 | +100.0% |
 | google | google/gemini-3-flash-preview | 4.75 | 9.5 | +100.0% |
+| google-ai-studio | google/gemini-3-flash-preview | 4.75 | 9.5 | +100.0% |
 
-## New listings (125)
+## New listings (119)
 
-- openrouter: anthropic/claude-mythos-5.2 at 128.0
-- openrouter: anthropic/claude-mythos-5 at 160.0
-- openrouter: anthropic/claude-mythos-5.1 at 160.0
-- openrouter: moonshotai/kimi-k2.5 at 8.0
-- openrouter: amazon/nova-2-lite-v1 at 8.58
-- openrouter: openai/gpt-oss-120b at 1.17
-- openrouter: gryphe/mythomax-l2-13b at 0.41
-- amazon-bedrock: amazon/nova-2-lite-v1 at 8.58
-- primeintellect: deepseek/deepseek-v4.1-flash-1017 at 2.294
-- krea: z-ai/glm-5.3 at 8.69
-- relace: amazon/ergo-1.0 at 8.3
-- primalabs: amazon/ergo-1.0 at 10.0
-- sambanova: z-ai/glm-5.3 at 14.6
-- openrouter: openai/gpt-oss-20b at 0.42
-- wafer: amazon/ergo-1.0 at 10.0
-- chutes: moonshotai/kimi-k3 at 30.35
 - openrouter: moonshotai/kimi-k3.1-pro at 24.553
 - relace: thinkingmachines/inkling-2-mini at 0.975
 - ionstream: deepseek/deepseek-v4.1-flash-1017 at 2.07
 - makora: google/gemma-4-31b-it at 1.14
+- featherless: qwen/qwen4-35b-a3b at 1.14
 - featherless: deepseek/deepseek-v3.2 at 3.42
 - relace: deepseek/deepseek-v4-flash at 0.82
 - crusoe: google/gemma-4-31b-it at 1.34
@@ -73,41 +58,56 @@ Window starts 2026-12-05. Source: [history/](history/).
 - kt: moonshotai/kimi-k3 at 47.0
 - nex-agi: moonshotai/kimi-k3.1-pro at 22.4
 - openrouter: inclusionai/lingsante-3.1-air-vl at 1.2
+- openrouter: xiaomi/mimo-v2.6-flash-mopd at 3.5
 - openrouter: baidu/ernie-5.5-flash-preview at 3.67
 - baidu: baidu/ernie-5.5-flash-preview at 3.67
+- featherless: deepseek/deepseek-chat-v3-0324 at 8.875
+- featherless: deepseek/deepseek-r1-0528 at 8.875
+- deepinfra: inclusionai/lingsante-3.1-air-vl at 1.2
+- featherless: xiaomi/mimo-v2.6-flash-mopd at 3.5
+- alibaba: z-ai/glm-5.4 at 14.6
+- openrouter: z-ai/glm-5.2:tee at 5.8
+- openrouter: mistralai/mistral-small-3.2-24b-instruct at 0.675
+- venice: deepseek/deepseek-v4.1-flash-1017 at 2.34
+- ambient: deepseek/deepseek-v4.1-flash-1017:batch at 0.795
+- modelrun: google/gemma-4-31b-it at 1.145
+- deepinfra: inclusionai/ling-3.2-flash at 3.0
+- modelrun: meta/muse-glimmer-30b at 3.55
+- modelrun: minimax/minimax-m3.1-flash at 1.755
+- chutes: moonshotai/kimi-k2.6 at 7.38
 
-## Removed listings (141)
+## Removed listings (103)
 
-- openrouter: anthracite-org/magnum-v4-72b
-- openrouter: mancer/weaver
-- openrouter: undi95/remm-slerp-l2-13b
-- openrouter: gryphe/mythomax-l2-13b
-- mancer-2: anthracite-org/magnum-v4-72b
-- mancer-2: deepseek/deepseek-v4-flash
-- mancer-2: deepseek/deepseek-v4-flash-0731
-- mancer-2: deepseek/deepseek-v4.1-flash
-- mancer-2: gryphe/mythomax-l2-13b
-- mancer-2: mancer/weaver
-- mancer-2: openai/gpt-oss-120b
-- mancer-2: qwen/qwen3.8-27b
-- mancer-2: undi95/remm-slerp-l2-13b
-- mancer-2: z-ai/glm-4.7
-- river: z-ai/glm-5.3
-- openrouter: xiaomi/mimo-v2.6-flash-mopd
-- featherless: xiaomi/mimo-v2.6-flash-mopd
+- krea: deepseek/deepseek-v4.1-flash-1017
+- krea: z-ai/glm-5.3
+- crusoe: google/gemma-4-31b-it
 - sambanova: z-ai/glm-5.3
-- openrouter: mistralai/devstral-2512
-- openrouter: mistralai/mistral-saba
-- openrouter: mistralai/mistral-large-2407
-- openrouter: mistralai/mixtral-8x22b-instruct
-- openrouter: mistralai/mistral-large
-- openrouter: openai/gpt-3.5-turbo-0613
-- openrouter: openai/gpt-3.5-turbo-16k
-- openrouter: openai/gpt-4
-- featherless: deepseek/deepseek-v3.2
-- chutes: deepseek/deepseek-v4.1-flash-1017
-- mistral: mistralai/devstral-2512
-- mistral: mistralai/mistral-large
+- tencent: tencent/hy4-preview
+- relace: thinkingmachines/inkling-2-mini
+- openrouter: nvidia/nemotron-3.5-lightning
+- openrouter: amazon/nova-premier-v1
+- openrouter: mistralai/mistral-small-3.2-24b-instruct
+- amazon-bedrock: amazon/nova-premier-v1
+- coreweave: deepseek/deepseek-chat-v3.1
+- venice: deepseek/deepseek-v3.2
+- chutes: deepseek/deepseek-v4-flash-0731
+- venice: deepseek/deepseek-v4-pro
+- venice: deepseek/deepseek-v4-pro-0813
+- venice: google/gemma-4-26b-a4b-it
+- venice: google/gemma-4-31b-it
+- venice: minimax/minimax-m3
+- venice: mistralai/mistral-small-3.2-24b-instruct
+- venice: moonshotai/kimi-k2.6
+- coreweave: nvidia/nemotron-3-ultra-550b-a55b
+- venice: nvidia/nemotron-3-ultra-550b-a55b
+- venice: nvidia/nemotron-3.5-lightning
+- venice: nvidia/nemotron-3.5-super-vl
+- venice: openai/gpt-oss-120b
+- venice: qwen/qwen3-235b-a22b-2507
+- venice: qwen/qwen3-coder
+- venice: qwen/qwen3-vl-235b-a22b-instruct
+- venice: qwen/qwen3.5-397b-a17b
+- venice: qwen/qwen3.6-27b
 
 ## Widest pack spread right now (p90 / p10 across providers)
 
@@ -117,9 +117,9 @@ Window starts 2026-12-05. Source: [history/](history/).
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 18.48 | 6.75x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| deepseek-v4-1-flash-1017 | 42 | 0.806 | 1.7845 | 3.9 | 4.84x |
+| deepseek-v4-flash | 8 | 0.196 | 0.662 | 0.98 | 5.0x |
+| deepseek-v4-1-flash-1017 | 42 | 0.806 | 1.95 | 3.9 | 4.84x |
 | gpt-oss-120b | 17 | 0.547 | 1.6 | 2.46 | 4.5x |
-| qwen3-5-9b | 6 | 0.195 | 0.495 | 0.85 | 4.36x |
-| inkling-2-mini | 7 | 0.3218 | 0.975 | 1.3965 | 4.34x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.074 | 3.73x |
+| deepseek-v4-flash-0731 | 15 | 0.56 | 0.91 | 2.2 | 3.93x |
+| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
