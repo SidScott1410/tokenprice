@@ -324,15 +324,15 @@
   },
   "deepseek-v4-1-flash-1017": {
    "cheapest": "relace",
-   "dearest": "baseten",
-   "max_blended_per_m": 5.07,
-   "median_blended_per_m": 1.95,
-   "median_x": 5.13,
+   "dearest": "deepseek",
+   "max_blended_per_m": 3.9,
+   "median_blended_per_m": 1.9675,
+   "median_x": 5.18,
    "min_blended_per_m": 0.38,
    "n": 42,
    "p10_blended_per_m": 0.806,
    "p90_blended_per_m": 3.9,
-   "ratio": 13.34,
+   "ratio": 10.26,
    "ratio_p90": 10.26,
    "ratio_p90_p10": 4.84
   },
@@ -410,7 +410,7 @@
    "cheapest": "baidu",
    "dearest": "wafer",
    "max_blended_per_m": 13.67,
-   "median_blended_per_m": 13.19,
+   "median_blended_per_m": 13.2,
    "median_x": 2.4,
    "min_blended_per_m": 5.4912,
    "n": 13,
@@ -428,11 +428,11 @@
    "median_x": 1.52,
    "min_blended_per_m": 6.6,
    "n": 13,
-   "p10_blended_per_m": 8.2,
+   "p10_blended_per_m": 8.0,
    "p90_blended_per_m": 10.0,
    "ratio": 1.52,
    "ratio_p90": 1.52,
-   "ratio_p90_p10": 1.22
+   "ratio_p90_p10": 1.25
   },
   "gemini-2-5-flash-lite": {
    "cheapest": "google-ai-studio",
@@ -848,11 +848,11 @@
    "median_x": 1.97,
    "min_blended_per_m": 4.77,
    "n": 16,
-   "p10_blended_per_m": 5.694,
+   "p10_blended_per_m": 5.4312,
    "p90_blended_per_m": 14.6,
    "ratio": 3.65,
    "ratio_p90": 3.06,
-   "ratio_p90_p10": 2.56
+   "ratio_p90_p10": 2.69
   },
   "glm-5-3": {
    "cheapest": "fireworks",
@@ -870,16 +870,16 @@
   },
   "glm-5-3-flash": {
    "cheapest": "relace",
-   "dearest": "reka",
-   "max_blended_per_m": 2.475,
-   "median_blended_per_m": 1.58,
-   "median_x": 5.83,
-   "min_blended_per_m": 0.2708,
-   "n": 33,
+   "dearest": "morph",
+   "max_blended_per_m": 4.28,
+   "median_blended_per_m": 1.6,
+   "median_x": 5.71,
+   "min_blended_per_m": 0.2801,
+   "n": 34,
    "p10_blended_per_m": 0.605,
    "p90_blended_per_m": 1.65,
-   "ratio": 9.14,
-   "ratio_p90": 6.09,
+   "ratio": 15.28,
+   "ratio_p90": 5.89,
    "ratio_p90_p10": 2.73
   },
   "glm-5-3-flash:batch": {
@@ -1572,8 +1572,8 @@
    "cheapest": "fireworks",
    "dearest": "amazon-bedrock",
    "max_blended_per_m": 64.0,
-   "median_blended_per_m": 31.11,
-   "median_x": 1.94,
+   "median_blended_per_m": 30.435,
+   "median_x": 1.9,
    "min_blended_per_m": 16.0,
    "n": 26,
    "p10_blended_per_m": 22.4,
@@ -1681,18 +1681,18 @@
    "ratio_p90_p10": 1.36
   },
   "minimax-m3-1-flash": {
-   "cheapest": "doubleword",
+   "cheapest": "modelrun",
    "dearest": "minimax",
    "max_blended_per_m": 1.95,
    "median_blended_per_m": 1.95,
-   "median_x": 1.16,
-   "min_blended_per_m": 1.68,
+   "median_x": 1.35,
+   "min_blended_per_m": 1.44,
    "n": 11,
-   "p10_blended_per_m": 1.7063,
+   "p10_blended_per_m": 1.68,
    "p90_blended_per_m": 1.95,
-   "ratio": 1.16,
-   "ratio_p90": 1.16,
-   "ratio_p90_p10": 1.14
+   "ratio": 1.35,
+   "ratio_p90": 1.35,
+   "ratio_p90_p10": 1.16
   },
   "mistral-large-2512": {
    "cheapest": "amazon-bedrock",
@@ -1755,14 +1755,14 @@
    "dearest": "together",
    "max_blended_per_m": 4.85,
    "median_blended_per_m": 3.9,
-   "median_x": 1.1,
-   "min_blended_per_m": 3.55,
+   "median_x": 1.38,
+   "min_blended_per_m": 2.83,
    "n": 3,
-   "p10_blended_per_m": 3.55,
+   "p10_blended_per_m": 2.83,
    "p90_blended_per_m": 4.85,
-   "ratio": 1.37,
-   "ratio_p90": 1.37,
-   "ratio_p90_p10": 1.37
+   "ratio": 1.71,
+   "ratio_p90": 1.71,
+   "ratio_p90_p10": 1.71
   },
   "muse-spark-1-3": {
    "cheapest": "google",
@@ -1807,18 +1807,18 @@
    "ratio_p90_p10": 1.0
   },
   "nemotron-3-5-lightning": {
-   "cheapest": "darkbloom",
+   "cheapest": "modelrun",
    "dearest": "deepinfra",
    "max_blended_per_m": 0.54,
-   "median_blended_per_m": 0.53,
-   "median_x": 1.72,
-   "min_blended_per_m": 0.308,
+   "median_blended_per_m": 0.325,
+   "median_x": 1.12,
+   "min_blended_per_m": 0.29,
    "n": 5,
-   "p10_blended_per_m": 0.308,
+   "p10_blended_per_m": 0.29,
    "p90_blended_per_m": 0.54,
-   "ratio": 1.75,
-   "ratio_p90": 1.75,
-   "ratio_p90_p10": 1.75
+   "ratio": 1.86,
+   "ratio_p90": 1.86,
+   "ratio_p90_p10": 1.86
   },
   "nemotron-3-5-super-vl": {
    "cheapest": "darkbloom",
@@ -1979,13 +1979,13 @@
    "dearest": "siliconflow",
    "max_blended_per_m": 5.64,
    "median_blended_per_m": 2.74,
-   "median_x": 2.16,
-   "min_blended_per_m": 1.266,
+   "median_x": 2.06,
+   "min_blended_per_m": 1.332,
    "n": 7,
    "p10_blended_per_m": 2.15,
    "p90_blended_per_m": 2.8,
-   "ratio": 4.45,
-   "ratio_p90": 2.21,
+   "ratio": 4.23,
+   "ratio_p90": 2.1,
    "ratio_p90_p10": 1.3
   },
   "qwen3-8-2-4t-a95b": {
@@ -2129,5 +2129,5 @@
    "ratio_p90_p10": 1.0
   }
  },
- "read_at": "2026-12-13T10:00:19Z"
+ "read_at": "2026-12-14T01:58:17Z"
 }
