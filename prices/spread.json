@@ -323,18 +323,18 @@
    "ratio_p90_p10": 2.62
   },
   "deepseek-v4-1-flash-1017": {
-   "cheapest": "relace",
+   "cheapest": "deepinfra",
    "dearest": "parasail",
    "max_blended_per_m": 3.9,
    "median_blended_per_m": 1.846,
-   "median_x": 4.86,
-   "min_blended_per_m": 0.38,
+   "median_x": 2.35,
+   "min_blended_per_m": 0.784,
    "n": 42,
-   "p10_blended_per_m": 0.855,
+   "p10_blended_per_m": 0.9,
    "p90_blended_per_m": 3.9,
-   "ratio": 10.26,
-   "ratio_p90": 10.26,
-   "ratio_p90_p10": 4.56
+   "ratio": 4.97,
+   "ratio_p90": 4.97,
+   "ratio_p90_p10": 4.33
   },
   "deepseek-v4-1-flash-1017:batch": {
    "cheapest": "together",
@@ -351,18 +351,18 @@
    "ratio_p90_p10": 1.65
   },
   "deepseek-v4-1-flash-1214": {
-   "cheapest": "relace",
-   "dearest": "alibaba",
+   "cheapest": "modelrun",
+   "dearest": "deepseek",
    "max_blended_per_m": 3.9,
-   "median_blended_per_m": 1.565,
-   "median_x": 4.12,
-   "min_blended_per_m": 0.38,
+   "median_blended_per_m": 1.6125,
+   "median_x": 2.32,
+   "min_blended_per_m": 0.695,
    "n": 34,
-   "p10_blended_per_m": 0.8,
-   "p90_blended_per_m": 2.8397,
-   "ratio": 10.26,
-   "ratio_p90": 7.47,
-   "ratio_p90_p10": 3.55
+   "p10_blended_per_m": 0.95,
+   "p90_blended_per_m": 3.25,
+   "ratio": 5.61,
+   "ratio_p90": 4.68,
+   "ratio_p90_p10": 3.42
   },
   "deepseek-v4-1-flash-1214:batch": {
    "cheapest": "sail-research",
@@ -393,18 +393,18 @@
    "ratio_p90_p10": 2.24
   },
   "deepseek-v4-flash": {
-   "cheapest": "baidu",
+   "cheapest": "cohere",
    "dearest": "azure",
    "max_blended_per_m": 1.89,
-   "median_blended_per_m": 0.504,
-   "median_x": 1.03,
-   "min_blended_per_m": 0.489,
+   "median_blended_per_m": 0.97,
+   "median_x": 1.98,
+   "min_blended_per_m": 0.49,
    "n": 7,
-   "p10_blended_per_m": 0.49,
+   "p10_blended_per_m": 0.504,
    "p90_blended_per_m": 0.98,
    "ratio": 3.86,
    "ratio_p90": 2.0,
-   "ratio_p90_p10": 2.0
+   "ratio_p90_p10": 1.94
   },
   "deepseek-v4-flash-0731": {
    "cheapest": "deepinfra",
@@ -421,32 +421,32 @@
    "ratio_p90_p10": 3.93
   },
   "deepseek-v4-pro": {
-   "cheapest": "baidu",
+   "cheapest": "relace",
    "dearest": "azure",
    "max_blended_per_m": 13.4,
-   "median_blended_per_m": 6.0,
-   "median_x": 1.33,
-   "min_blended_per_m": 4.5072,
+   "median_blended_per_m": 7.28,
+   "median_x": 1.34,
+   "min_blended_per_m": 5.4128,
    "n": 7,
-   "p10_blended_per_m": 4.5663,
-   "p90_blended_per_m": 9.912,
-   "ratio": 2.97,
-   "ratio_p90": 2.2,
-   "ratio_p90_p10": 2.17
+   "p10_blended_per_m": 6.0,
+   "p90_blended_per_m": 11.83,
+   "ratio": 2.48,
+   "ratio_p90": 2.19,
+   "ratio_p90_p10": 1.97
   },
   "deepseek-v4-pro-0813": {
-   "cheapest": "baidu",
+   "cheapest": "relace",
    "dearest": "wafer",
    "max_blended_per_m": 13.67,
-   "median_blended_per_m": 13.15,
-   "median_x": 2.39,
-   "min_blended_per_m": 5.4912,
+   "median_blended_per_m": 13.2,
+   "median_x": 2.02,
+   "min_blended_per_m": 6.55,
    "n": 15,
-   "p10_blended_per_m": 6.55,
+   "p10_blended_per_m": 7.28,
    "p90_blended_per_m": 13.2,
-   "ratio": 2.49,
-   "ratio_p90": 2.4,
-   "ratio_p90_p10": 2.02
+   "ratio": 2.09,
+   "ratio_p90": 2.02,
+   "ratio_p90_p10": 1.81
   },
   "ergo-1-0": {
    "cheapest": "chutes",
@@ -456,11 +456,11 @@
    "median_x": 1.52,
    "min_blended_per_m": 6.6,
    "n": 11,
-   "p10_blended_per_m": 7.8,
+   "p10_blended_per_m": 7.27,
    "p90_blended_per_m": 10.0,
    "ratio": 1.8,
    "ratio_p90": 1.52,
-   "ratio_p90_p10": 1.28
+   "ratio_p90_p10": 1.38
   },
   "gemini-3-1-flash-image": {
    "cheapest": "google-ai-studio",
@@ -746,10 +746,10 @@
    "cheapest": "modal",
    "dearest": "sambanova",
    "max_blended_per_m": 3.83,
-   "median_blended_per_m": 1.175,
-   "median_x": 1.84,
+   "median_blended_per_m": 1.2,
+   "median_x": 1.88,
    "min_blended_per_m": 0.64,
-   "n": 18,
+   "n": 19,
    "p10_blended_per_m": 1.12,
    "p90_blended_per_m": 2.38,
    "ratio": 5.98,
@@ -816,29 +816,29 @@
    "cheapest": "chutes",
    "dearest": "z.ai",
    "max_blended_per_m": 14.6,
-   "median_blended_per_m": 11.242,
-   "median_x": 1.15,
+   "median_blended_per_m": 13.14,
+   "median_x": 1.34,
    "min_blended_per_m": 9.79,
    "n": 6,
    "p10_blended_per_m": 9.79,
-   "p90_blended_per_m": 13.87,
+   "p90_blended_per_m": 14.6,
    "ratio": 1.49,
-   "ratio_p90": 1.42,
-   "ratio_p90_p10": 1.42
+   "ratio_p90": 1.49,
+   "ratio_p90_p10": 1.49
   },
   "glm-5-2": {
-   "cheapest": "baidu",
+   "cheapest": "deepinfra",
    "dearest": "wafer",
    "max_blended_per_m": 17.407,
-   "median_blended_per_m": 9.417,
-   "median_x": 4.78,
-   "min_blended_per_m": 1.971,
+   "median_blended_per_m": 12.337,
+   "median_x": 2.59,
+   "min_blended_per_m": 4.77,
    "n": 16,
-   "p10_blended_per_m": 5.84,
+   "p10_blended_per_m": 6.789,
    "p90_blended_per_m": 14.6,
-   "ratio": 8.83,
-   "ratio_p90": 7.41,
-   "ratio_p90_p10": 2.5
+   "ratio": 3.65,
+   "ratio_p90": 3.06,
+   "ratio_p90_p10": 2.15
   },
   "glm-5-3": {
    "cheapest": "fireworks",
@@ -1376,8 +1376,8 @@
    "cheapest": "near-ai",
    "dearest": "sambanova",
    "max_blended_per_m": 2.99,
-   "median_blended_per_m": 1.32,
-   "median_x": 2.75,
+   "median_blended_per_m": 1.95,
+   "median_x": 4.06,
    "min_blended_per_m": 0.48,
    "n": 17,
    "p10_blended_per_m": 0.547,
@@ -1527,32 +1527,32 @@
    "ratio_p90_p10": 1.35
   },
   "kimi-k3": {
-   "cheapest": "relace",
+   "cheapest": "fireworks",
    "dearest": "alibaba",
    "max_blended_per_m": 55.2,
    "median_blended_per_m": 48.0,
-   "median_x": 4.38,
-   "min_blended_per_m": 10.95,
-   "n": 20,
-   "p10_blended_per_m": 29.076,
+   "median_x": 2.0,
+   "min_blended_per_m": 24.0,
+   "n": 19,
+   "p10_blended_per_m": 30.35,
    "p90_blended_per_m": 48.43,
-   "ratio": 5.04,
-   "ratio_p90": 4.42,
-   "ratio_p90_p10": 1.67
+   "ratio": 2.3,
+   "ratio_p90": 2.02,
+   "ratio_p90_p10": 1.6
   },
   "kimi-k3-1-pro": {
    "cheapest": "fireworks",
    "dearest": "amazon-bedrock",
    "max_blended_per_m": 64.0,
-   "median_blended_per_m": 31.11,
-   "median_x": 1.94,
+   "median_blended_per_m": 30.47,
+   "median_x": 1.9,
    "min_blended_per_m": 16.0,
-   "n": 28,
+   "n": 29,
    "p10_blended_per_m": 22.4,
-   "p90_blended_per_m": 33.984,
+   "p90_blended_per_m": 32.0,
    "ratio": 4.0,
-   "ratio_p90": 2.12,
-   "ratio_p90_p10": 1.52
+   "ratio_p90": 2.0,
+   "ratio_p90_p10": 1.43
   },
   "kimi-k3-1-pro:batch": {
    "cheapest": "morph",
@@ -1600,8 +1600,8 @@
    "cheapest": "deepinfra",
    "dearest": "featherless",
    "max_blended_per_m": 2.65,
-   "median_blended_per_m": 1.06,
-   "median_x": 1.08,
+   "median_blended_per_m": 1.085,
+   "median_x": 1.11,
    "min_blended_per_m": 0.98,
    "n": 4,
    "p10_blended_per_m": 0.98,
@@ -1639,8 +1639,8 @@
    "ratio_p90_p10": 1.36
   },
   "minimax-m3-1-flash": {
-   "cheapest": "minimax",
-   "dearest": "together",
+   "cheapest": "venice",
+   "dearest": "minimax",
    "max_blended_per_m": 1.95,
    "median_blended_per_m": 1.95,
    "median_x": 2.0,
@@ -1810,10 +1810,10 @@
    "cheapest": "fireworks",
    "dearest": "baseten",
    "max_blended_per_m": 7.8,
-   "median_blended_per_m": 5.965,
-   "median_x": 1.53,
+   "median_blended_per_m": 6.25,
+   "median_x": 1.6,
    "min_blended_per_m": 3.9,
-   "n": 4,
+   "n": 5,
    "p10_blended_per_m": 3.9,
    "p90_blended_per_m": 7.8,
    "ratio": 2.0,
@@ -1923,14 +1923,14 @@
    "dearest": "together",
    "max_blended_per_m": 0.92,
    "median_blended_per_m": 0.495,
-   "median_x": 2.36,
-   "min_blended_per_m": 0.21,
+   "median_x": 2.15,
+   "min_blended_per_m": 0.23,
    "n": 6,
-   "p10_blended_per_m": 0.21,
+   "p10_blended_per_m": 0.23,
    "p90_blended_per_m": 0.85,
-   "ratio": 4.38,
-   "ratio_p90": 4.05,
-   "ratio_p90_p10": 4.05
+   "ratio": 4.0,
+   "ratio_p90": 3.7,
+   "ratio_p90_p10": 3.7
   },
   "qwen3-6-27b": {
    "cheapest": "chutes",
@@ -1951,13 +1951,13 @@
    "dearest": "siliconflow",
    "max_blended_per_m": 5.64,
    "median_blended_per_m": 2.74,
-   "median_x": 1.99,
-   "min_blended_per_m": 1.376,
+   "median_x": 2.28,
+   "min_blended_per_m": 1.2,
    "n": 7,
    "p10_blended_per_m": 2.15,
    "p90_blended_per_m": 2.8,
-   "ratio": 4.1,
-   "ratio_p90": 2.03,
+   "ratio": 4.7,
+   "ratio_p90": 2.33,
    "ratio_p90_p10": 1.3
   },
   "qwen3-8-2-4t-a95b": {
@@ -1987,20 +1987,6 @@
    "ratio": 3.02,
    "ratio_p90": 2.43,
    "ratio_p90_p10": 1.97
-  },
-  "qwen3-8-flash": {
-   "cheapest": "alibaba",
-   "dearest": "featherless",
-   "max_blended_per_m": 1.65,
-   "median_blended_per_m": 1.605,
-   "median_x": 1.03,
-   "min_blended_per_m": 1.56,
-   "n": 2,
-   "p10_blended_per_m": 1.56,
-   "p90_blended_per_m": 1.65,
-   "ratio": 1.06,
-   "ratio_p90": 1.06,
-   "ratio_p90_p10": 1.06
   },
   "qwen3-coder-30b-a3b-instruct": {
    "cheapest": "siliconflow",
@@ -2101,5 +2087,5 @@
    "ratio_p90_p10": 1.0
   }
  },
- "read_at": "2026-12-17T00:13:28Z"
+ "read_at": "2026-12-17T06:04:13Z"
 }
