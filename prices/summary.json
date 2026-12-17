@@ -1,10 +1,10 @@
 {
- "checked_at": "2026-12-17T06:04:13Z",
+ "checked_at": "2026-12-17T13:17:44Z",
  "models": 460,
  "models_with_spread": 149,
  "providers": 86,
- "read_at": "2026-12-17T06:04:13Z",
- "records": 1901,
+ "read_at": "2026-12-17T13:17:44Z",
+ "records": 1899,
  "top_spread_model": "glm-5-3-flash",
  "top_spread_p90_model": "llama-3-1-8b-instruct",
  "top_spread_p90_ratio": 6.29,
