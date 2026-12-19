@@ -359,10 +359,10 @@
    "min_blended_per_m": 0.32,
    "n": 43,
    "p10_blended_per_m": 0.936,
-   "p90_blended_per_m": 2.8397,
+   "p90_blended_per_m": 2.3525,
    "ratio": 14.84,
-   "ratio_p90": 8.87,
-   "ratio_p90_p10": 3.03
+   "ratio_p90": 7.35,
+   "ratio_p90_p10": 2.51
   },
   "deepseek-v4-1-flash-1214:batch": {
    "cheapest": "sail-research",
@@ -788,8 +788,8 @@
    "cheapest": "modal",
    "dearest": "sambanova",
    "max_blended_per_m": 3.83,
-   "median_blended_per_m": 1.205,
-   "median_x": 1.88,
+   "median_blended_per_m": 1.1905,
+   "median_x": 1.86,
    "min_blended_per_m": 0.64,
    "n": 20,
    "p10_blended_per_m": 1.12,
@@ -1423,10 +1423,10 @@
    "min_blended_per_m": 0.272,
    "n": 9,
    "p10_blended_per_m": 0.288,
-   "p90_blended_per_m": 1.074,
+   "p90_blended_per_m": 1.056,
    "ratio": 4.6,
-   "ratio_p90": 3.95,
-   "ratio_p90_p10": 3.73
+   "ratio_p90": 3.88,
+   "ratio_p90_p10": 3.67
   },
   "gpt-oss-safeguard-20b": {
    "cheapest": "amazon-bedrock",
@@ -1569,18 +1569,18 @@
    "ratio_p90_p10": 1.65
   },
   "kimi-k3-1-pro": {
-   "cheapest": "ornn",
+   "cheapest": "fireworks",
    "dearest": "amazon-bedrock",
    "max_blended_per_m": 64.0,
-   "median_blended_per_m": 31.875,
-   "median_x": 2.0,
-   "min_blended_per_m": 15.9,
-   "n": 30,
-   "p10_blended_per_m": 22.08,
-   "p90_blended_per_m": 34.34,
-   "ratio": 4.03,
-   "ratio_p90": 2.16,
-   "ratio_p90_p10": 1.56
+   "median_blended_per_m": 31.75,
+   "median_x": 1.98,
+   "min_blended_per_m": 16.0,
+   "n": 29,
+   "p10_blended_per_m": 22.7,
+   "p90_blended_per_m": 32.0,
+   "ratio": 4.0,
+   "ratio_p90": 2.0,
+   "ratio_p90_p10": 1.41
   },
   "kimi-k3-1-pro:batch": {
    "cheapest": "morph",
@@ -1979,14 +1979,14 @@
    "dearest": "together",
    "max_blended_per_m": 0.92,
    "median_blended_per_m": 0.495,
-   "median_x": 2.65,
-   "min_blended_per_m": 0.187,
+   "median_x": 2.15,
+   "min_blended_per_m": 0.23,
    "n": 6,
-   "p10_blended_per_m": 0.187,
+   "p10_blended_per_m": 0.23,
    "p90_blended_per_m": 0.85,
-   "ratio": 4.92,
-   "ratio_p90": 4.55,
-   "ratio_p90_p10": 4.55
+   "ratio": 4.0,
+   "ratio_p90": 3.7,
+   "ratio_p90_p10": 3.7
   },
   "qwen3-6-27b": {
    "cheapest": "deepinfra",
@@ -2157,5 +2157,5 @@
    "ratio_p90_p10": 1.0
   }
  },
- "read_at": "2026-12-19T18:30:00Z"
+ "read_at": "2026-12-19T22:14:21Z"
 }
