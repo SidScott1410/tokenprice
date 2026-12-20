@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-20T18:30:41Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-20T22:29:37Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-13. Source: [history/](history/).
 
 ## Biggest cuts
@@ -10,24 +10,23 @@ Window starts 2026-12-13. Source: [history/](history/).
 | relace | deepseek/deepseek-v4.1-flash-1214 | 1.52 | 0.32 | -78.9% |
 | openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 0.98 | -74.9% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.975 | 0.3218 | -67.0% |
-| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 0.74 | -66.1% |
 | relace | deepseek/deepseek-v4.1-flash | 2.54 | 0.93 | -63.4% |
+| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 0.8 | -63.3% |
 | openrouter | reflection/beam-1.0-501b-a23b | 3.25 | 1.325 | -59.2% |
 | hyperbolic | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.91 | -53.3% |
 | openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.76 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 | doubleword | deepseek/deepseek-v4.1-flash-1017 | 2.86 | 1.43 | -50.0% |
 | minimax | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
 | cloudflare | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.975 | -50.0% |
 | openrouter | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
-| streamlake | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.975 | -50.0% |
 
 ## Biggest rises
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| morph | deepseek/deepseek-v4.1-flash-1214 | 1.3 | 11.74 | +803.1% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 0.975 | 5.85 | +500.0% |
 | baidu | deepseek/deepseek-v4-flash | 0.195 | 0.98 | +402.5% |
 | openai | openai/gpt-6-astra | 80.0 | 320.0 | +300.0% |
@@ -42,8 +41,9 @@ Window starts 2026-12-13. Source: [history/](history/).
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
 | openrouter | deepseek/deepseek-v4.1-flash | 0.6474 | 1.49 | +130.2% |
 | baidu | deepseek/deepseek-v4-pro | 5.4181 | 11.83 | +118.3% |
+| openrouter | ~z-ai/glm-flash-latest | 0.2801 | 0.594 | +112.1% |
 
-## New listings (172)
+## New listings (173)
 
 - openrouter: z-ai/glm-5.2 at 7.88
 - baidu: deepseek/deepseek-v4.1-flash at 0.6474

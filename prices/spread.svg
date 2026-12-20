@@ -2,7 +2,7 @@
 <rect width="920" height="480" fill="#ffffff" rx="6"/>
 <text x="260" y="20" font-size="15" font-weight="600">Same model, different sellers</text>
 <text x="260" y="38" opacity=".65">Blended USD per M tokens (input + 3 × output), log scale. Dot = seller, bar = median, right = dearest/cheapest.</text>
-<text x="872" y="20" text-anchor="end" opacity=".5">2026-12-20T18:30:41Z</text>
+<text x="872" y="20" text-anchor="end" opacity=".5">2026-12-20T22:29:37Z</text>
 <text x="14" y="38" opacity=".5">sellers</text>
 <line x1="260.0" x2="260.0" y1="50" y2="454" stroke="#000" stroke-opacity=".12"/>
 <text x="260.0" y="470" text-anchor="middle" opacity=".65">$0.1</text>
@@ -17,8 +17,9 @@
 <text x="30" y="73.0" text-anchor="end" opacity=".5">43</text>
 <circle cx="363.1" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="431.8" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="437.3" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="442.0" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="443.7" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="444.2" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="455.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="458.1" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="458.3" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -33,7 +34,6 @@
 <circle cx="464.0" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="466.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="471.3" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="486.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="489.3" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="491.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="494.1" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -198,7 +198,6 @@
 <circle cx="766.5" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="766.5" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="766.7" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="767.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="770.4" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="771.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="771.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -211,7 +210,8 @@
 <circle cx="771.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="771.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="771.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="779.5" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="775.0" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="780.8" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="783.4" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="783.4" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="832.5" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -230,8 +230,8 @@
 <circle cx="602.1" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="605.5" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="614.4" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="619.0" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="619.4" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="621.4" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="621.9" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="624.2" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="625.1" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -242,7 +242,7 @@
 <circle cx="649.1" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="663.0" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="668.4" cy="199.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<line x1="620.4" x2="620.4" y1="191.0" y2="207.0" stroke="#d6453b" stroke-width="2.5"/>
+<line x1="619.2" x2="619.2" y1="191.0" y2="207.0" stroke="#d6453b" stroke-width="2.5"/>
 <text x="676.4" y="203.0" opacity=".65">3.0x</text>
 <line x1="260" x2="872" y1="225.0" y2="225.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="229.0" text-anchor="end">gemma-4-31b-it</text>

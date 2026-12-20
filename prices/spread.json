@@ -358,25 +358,25 @@
    "median_x": 4.39,
    "min_blended_per_m": 0.32,
    "n": 43,
-   "p10_blended_per_m": 0.91,
+   "p10_blended_per_m": 0.8,
    "p90_blended_per_m": 2.3525,
    "ratio": 14.84,
    "ratio_p90": 7.35,
-   "ratio_p90_p10": 2.59
+   "ratio_p90_p10": 2.94
   },
   "deepseek-v4-1-flash-1214:batch": {
-   "cheapest": "sail-research",
-   "dearest": "morph",
-   "max_blended_per_m": 0.645,
-   "median_blended_per_m": 0.5725,
-   "median_x": 1.15,
-   "min_blended_per_m": 0.5,
+   "cheapest": "morph",
+   "dearest": "sail-research",
+   "max_blended_per_m": 0.5,
+   "median_blended_per_m": 0.4495,
+   "median_x": 1.13,
+   "min_blended_per_m": 0.399,
    "n": 2,
-   "p10_blended_per_m": 0.5,
-   "p90_blended_per_m": 0.645,
-   "ratio": 1.29,
-   "ratio_p90": 1.29,
-   "ratio_p90_p10": 1.29
+   "p10_blended_per_m": 0.399,
+   "p90_blended_per_m": 0.5,
+   "ratio": 1.25,
+   "ratio_p90": 1.25,
+   "ratio_p90_p10": 1.25
   },
   "deepseek-v4-1-flash-1214:tee": {
    "cheapest": "chutes",
@@ -1577,10 +1577,10 @@
    "min_blended_per_m": 16.0,
    "n": 29,
    "p10_blended_per_m": 22.7,
-   "p90_blended_per_m": 35.207,
+   "p90_blended_per_m": 35.715,
    "ratio": 4.0,
-   "ratio_p90": 2.2,
-   "ratio_p90_p10": 1.55
+   "ratio_p90": 2.23,
+   "ratio_p90_p10": 1.57
   },
   "kimi-k3-1-pro:batch": {
    "cheapest": "morph",
@@ -1765,13 +1765,13 @@
    "ratio_p90_p10": 1.0
   },
   "muse-glimmer-1-5": {
-   "cheapest": "deepinfra",
+   "cheapest": "io-net",
    "dearest": "inworld",
    "max_blended_per_m": 3.9,
    "median_blended_per_m": 3.9,
    "median_x": 1.0,
    "min_blended_per_m": 3.9,
-   "n": 2,
+   "n": 3,
    "p10_blended_per_m": 3.9,
    "p90_blended_per_m": 3.9,
    "ratio": 1.0,
@@ -2007,13 +2007,13 @@
    "dearest": "siliconflow",
    "max_blended_per_m": 5.64,
    "median_blended_per_m": 2.755,
-   "median_x": 1.95,
-   "min_blended_per_m": 1.41,
+   "median_x": 2.03,
+   "min_blended_per_m": 1.36,
    "n": 8,
    "p10_blended_per_m": 2.15,
    "p90_blended_per_m": 2.8,
-   "ratio": 4.0,
-   "ratio_p90": 1.99,
+   "ratio": 4.15,
+   "ratio_p90": 2.06,
    "ratio_p90_p10": 1.3
   },
   "qwen3-8-2-4t-a95b": {
@@ -2034,8 +2034,8 @@
    "cheapest": "streamlake",
    "dearest": "cloudflare",
    "max_blended_per_m": 10.05,
-   "median_blended_per_m": 5.8425,
-   "median_x": 1.76,
+   "median_blended_per_m": 5.765,
+   "median_x": 1.73,
    "min_blended_per_m": 3.325,
    "n": 22,
    "p10_blended_per_m": 4.09,
@@ -2157,5 +2157,5 @@
    "ratio_p90_p10": 1.0
   }
  },
- "read_at": "2026-12-20T18:30:41Z"
+ "read_at": "2026-12-20T22:29:37Z"
 }
