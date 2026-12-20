@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-20T01:06:38Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-20T06:28:47Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-13. Source: [history/](history/).
 
 ## Biggest cuts
@@ -8,6 +8,7 @@ Window starts 2026-12-13. Source: [history/](history/).
 | provider | model | from | to | change |
 |---|---|---|---|---|
 | relace | deepseek/deepseek-v4.1-flash-1214 | 1.52 | 0.32 | -78.9% |
+| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 0.5 | -77.1% |
 | openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 0.98 | -74.9% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.975 | 0.3218 | -67.0% |
 | relace | deepseek/deepseek-v4.1-flash | 2.54 | 0.93 | -63.4% |
@@ -20,7 +21,6 @@ Window starts 2026-12-13. Source: [history/](history/).
 | krea | deepseek/deepseek-v4.1-flash-1214 | 2.6 | 1.3 | -50.0% |
 | digitalocean | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.95 | -50.0% |
 | coreweave | qwen/qwen3.8-27b | 7.85 | 3.95 | -49.7% |
-| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 1.12 | -48.7% |
 | openrouter | nvidia/nemotron-3-ultra-550b-a55b | 7.1 | 3.9 | -45.1% |
 
 ## Biggest rises
@@ -40,8 +40,8 @@ Window starts 2026-12-13. Source: [history/](history/).
 | baidu | z-ai/glm-5.2 | 5.4312 | 14.6 | +168.8% |
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
 | openrouter | deepseek/deepseek-v4.1-flash | 0.6474 | 1.49 | +130.2% |
-| primeintellect | qwen/qwen3.6-35b-a3b | 1.266 | 2.82 | +122.7% |
 | baidu | deepseek/deepseek-v4-pro | 5.4181 | 11.83 | +118.3% |
+| primeintellect | qwen/qwen3.6-35b-a3b | 1.266 | 2.751 | +117.3% |
 
 ## New listings (170)
 
@@ -115,10 +115,10 @@ Window starts 2026-12-13. Source: [history/](history/).
 |---|---|---|---|---|---|
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| qwen3-5-9b | 6 | 0.166 | 0.495 | 0.85 | 5.12x |
-| gpt-oss-120b | 16 | 0.547 | 1.276 | 2.6 | 4.75x |
+| gpt-oss-120b | 16 | 0.547 | 1.635 | 2.6 | 4.75x |
 | deepseek-v4-1-flash-1017 | 41 | 0.9 | 1.872 | 3.9 | 4.33x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| qwen3-5-9b | 6 | 0.206 | 0.495 | 0.85 | 4.13x |
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 11.088 | 4.05x |
 | deepseek-v4-flash-0731 | 14 | 0.56 | 0.8565 | 2.2 | 3.93x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.074 | 3.73x |
