@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-20T06:28:47Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-20T13:27:32Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-13. Source: [history/](history/).
 
 ## Biggest cuts
@@ -8,9 +8,9 @@ Window starts 2026-12-13. Source: [history/](history/).
 | provider | model | from | to | change |
 |---|---|---|---|---|
 | relace | deepseek/deepseek-v4.1-flash-1214 | 1.52 | 0.32 | -78.9% |
-| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 0.5 | -77.1% |
 | openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 0.98 | -74.9% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.975 | 0.3218 | -67.0% |
+| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 0.74 | -66.1% |
 | relace | deepseek/deepseek-v4.1-flash | 2.54 | 0.93 | -63.4% |
 | openrouter | reflection/beam-1.0-501b-a23b | 3.25 | 1.325 | -59.2% |
 | hyperbolic | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.91 | -53.3% |
@@ -43,7 +43,7 @@ Window starts 2026-12-13. Source: [history/](history/).
 | baidu | deepseek/deepseek-v4-pro | 5.4181 | 11.83 | +118.3% |
 | primeintellect | qwen/qwen3.6-35b-a3b | 1.266 | 2.751 | +117.3% |
 
-## New listings (170)
+## New listings (169)
 
 - openrouter: z-ai/glm-5.2 at 7.88
 - baidu: deepseek/deepseek-v4.1-flash at 0.6474
@@ -76,7 +76,7 @@ Window starts 2026-12-13. Source: [history/](history/).
 - primeintellect: deepseek/deepseek-v4.1-flash-1214 at 1.56
 - parasail: deepseek/deepseek-v4.1-flash-1214 at 1.95
 
-## Removed listings (121)
+## Removed listings (125)
 
 - pearl-research: z-ai/glm-5.3
 - relace: deepseek/deepseek-v4-flash
@@ -118,8 +118,8 @@ Window starts 2026-12-13. Source: [history/](history/).
 | gpt-oss-120b | 16 | 0.547 | 1.635 | 2.6 | 4.75x |
 | deepseek-v4-1-flash-1017 | 41 | 0.9 | 1.872 | 3.9 | 4.33x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| qwen3-5-9b | 6 | 0.206 | 0.495 | 0.85 | 4.13x |
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 11.088 | 4.05x |
 | deepseek-v4-flash-0731 | 14 | 0.56 | 0.8565 | 2.2 | 3.93x |
-| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.074 | 3.73x |
+| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
+| qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
 | gemma-3-27b-it | 3 | 0.448 | 1.0 | 1.43 | 3.19x |

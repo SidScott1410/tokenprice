@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "read_at": "2026-12-20T06:28:47Z",
+  "read_at": "2026-12-20T13:27:32Z",
   "source": "tokenprice",
   "url": "https://github.com/SidScott1410/tokenprice"
  },
@@ -52,12 +52,12 @@
   "output_cost_per_token": 1.6e-06
  },
  "openrouter/amazon/ergo-1.0": {
-  "cache_read_input_token_cost": 2.574e-08,
-  "input_cost_per_token": 7.8e-07,
+  "cache_read_input_token_cost": 3e-08,
+  "input_cost_per_token": 1e-06,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 2.34e-06
+  "output_cost_per_token": 3e-06
  },
  "openrouter/amazon/ergo-1.0:batch": {
   "cache_read_input_token_cost": 1.5e-08,
@@ -1479,11 +1479,12 @@
   "output_cost_per_token": 3e-07
  },
  "openrouter/moonshotai/kimi-k2.5": {
-  "input_cost_per_token": 6e-07,
+  "cache_read_input_token_cost": 1.5e-07,
+  "input_cost_per_token": 5e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 3e-06
+  "output_cost_per_token": 2.5e-06
  },
  "openrouter/moonshotai/kimi-k2.6": {
   "cache_read_input_token_cost": 1.5e-07,
@@ -2578,12 +2579,12 @@
   "output_cost_per_token": 1.88e-06
  },
  "openrouter/qwen/qwen3.5-35b-a3b": {
-  "cache_read_input_token_cost": 5e-08,
-  "input_cost_per_token": 1.5e-07,
+  "cache_read_input_token_cost": 3.25e-08,
+  "input_cost_per_token": 6.5e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 1e-06
+  "output_cost_per_token": 7.5e-07
  },
  "openrouter/qwen/qwen3.5-397b-a17b": {
   "cache_read_input_token_cost": 2.2e-07,
