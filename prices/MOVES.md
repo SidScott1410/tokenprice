@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-21T09:08:23Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-21T19:06:15Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-14. Source: [history/](history/).
 
 ## Biggest cuts
@@ -10,18 +10,18 @@ Window starts 2026-12-14. Source: [history/](history/).
 | relace | deepseek/deepseek-v4.1-flash-1214 | 1.52 | 0.32 | -78.9% |
 | openrouter | deepseek/deepseek-v4.1-flash-1017 | 3.9 | 0.98 | -74.9% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.975 | 0.3218 | -67.0% |
+| baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 1.2808 | -65.1% |
 | relace | deepseek/deepseek-v4.1-flash | 2.54 | 0.93 | -63.4% |
 | inferencenet | deepseek/deepseek-v4.1-flash-1214 | 2.182 | 0.8 | -63.3% |
 | openrouter | google/gemma-3-27b-it | 1.43 | 0.56 | -60.8% |
 | openrouter | reflection/beam-1.0-501b-a23b | 3.25 | 1.325 | -59.2% |
+| baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.4912 | -58.4% |
 | hyperbolic | deepseek/deepseek-v4.1-flash-1017 | 1.95 | 0.91 | -53.3% |
+| deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
 | cloudflare | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.975 | -50.0% |
-| krea | deepseek/deepseek-v4.1-flash-1214 | 2.6 | 1.3 | -50.0% |
+| openrouter | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
+| streamlake | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.975 | -50.0% |
 | digitalocean | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.95 | -50.0% |
-| coreweave | qwen/qwen3.8-27b | 7.85 | 3.95 | -49.7% |
-| openrouter | nvidia/nemotron-3-ultra-550b-a55b | 7.1 | 3.9 | -45.1% |
-| featherless | tencent/hy4-flash | 0.8451 | 0.4695 | -44.4% |
-| doubleword | deepseek/deepseek-v4.1-flash-1017 | 2.47 | 1.43 | -42.1% |
 
 ## Biggest rises
 
@@ -34,16 +34,16 @@ Window starts 2026-12-14. Source: [history/](history/).
 | openai | openai/gpt-6.1-sol-pro | 16.0 | 64.0 | +300.0% |
 | fireworks | z-ai/glm-5.3 | 3.65 | 14.6 | +300.0% |
 | fireworks | z-ai/glm-5.3-flash | 0.4125 | 1.65 | +300.0% |
+| particle-ai | deepseek/deepseek-v4.1-flash-1214 | 2.75 | 9.1 | +230.9% |
 | relace | z-ai/glm-5.3-flash | 0.2801 | 0.82 | +192.8% |
 | baidu | z-ai/glm-5.2 | 5.4312 | 14.6 | +168.8% |
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
 | particle-ai | moonshotai/kimi-k3.1-pro | 23.68 | 54.428 | +129.8% |
-| baidu | deepseek/deepseek-v4-pro | 5.4181 | 11.83 | +118.3% |
 | openrouter | ~z-ai/glm-flash-latest | 0.2801 | 0.594 | +112.1% |
-| primeintellect | qwen/qwen3.6-35b-a3b | 1.332 | 2.82 | +111.7% |
-| openrouter | ~deepseek/deepseek-pro-latest | 6.55 | 13.2 | +101.5% |
+| primeintellect | qwen/qwen3.6-35b-a3b | 1.332 | 2.751 | +106.5% |
+| fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 
-## New listings (173)
+## New listings (182)
 
 - deepseek: deepseek/deepseek-v4.1-flash-1017 at 3.9
 - modelrun: meta/muse-glimmer-30b at 2.83
@@ -76,7 +76,7 @@ Window starts 2026-12-14. Source: [history/](history/).
 - alibaba: z-ai/glm-5.4 at 16.79
 - openrouter: qwen/qwen3.8-flash-next at 1.65
 
-## Removed listings (133)
+## Removed listings (139)
 
 - relace: deepseek/deepseek-v4-flash
 - nebius: deepseek/deepseek-v4-flash-0731
@@ -116,10 +116,10 @@ Window starts 2026-12-14. Source: [history/](history/).
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | gpt-oss-120b | 16 | 0.547 | 1.46 | 2.6 | 4.75x |
-| deepseek-v4-1-flash-1017 | 41 | 0.9 | 1.872 | 3.9 | 4.33x |
+| deepseek-v4-1-flash-1017 | 40 | 0.9 | 1.585 | 3.9 | 4.33x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 11.088 | 4.05x |
-| deepseek-v4-1-flash-1214 | 42 | 0.81 | 1.5112 | 3.25 | 4.01x |
-| deepseek-v4-flash-0731 | 14 | 0.56 | 0.8615 | 2.2 | 3.93x |
-| qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
-| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.041 | 3.61x |
+| qwen3-5-9b | 6 | 0.217 | 0.495 | 0.85 | 3.92x |
+| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
+| gemma-4-31b-it:tee | 3 | 0.984 | 1.23 | 3.4 | 3.46x |
+| deepseek-v4-1-flash | 18 | 1.17 | 2.1075 | 3.9 | 3.33x |
