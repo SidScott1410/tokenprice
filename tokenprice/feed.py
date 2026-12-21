@@ -19,7 +19,13 @@ from pathlib import Path
 
 from .schema import Record
 
-ROOT = Path(__file__).resolve().parent.parent / "prices"
+_PKG = Path(__file__).resolve().parent
+# In a source checkout the live feed lives in <repo>/prices (written hourly by CI).
+# An installed wheel has no repo, so it reads the snapshot bundled at build time
+# into tokenprice/_snapshot (see setup.py).
+_REPO_PRICES = _PKG.parent / "prices"
+SNAPSHOT = _PKG / "_snapshot"
+ROOT = _REPO_PRICES if (_PKG.parent / "pyproject.toml").exists() and _REPO_PRICES.is_dir() else SNAPSHOT
 
 
 def write_run(records: list[Record], root: Path | None = None, read_at: str | None = None) -> dict:

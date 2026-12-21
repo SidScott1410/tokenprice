@@ -1,0 +1,2 @@
+# The sdist must carry the snapshot so a wheel built from it can bundle it.
+include prices/latest.json prices/litellm.json prices/markup.json prices/spread.json prices/summary.json
