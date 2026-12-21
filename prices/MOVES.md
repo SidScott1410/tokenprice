@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-21T02:14:13Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-21T09:08:23Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-14. Source: [history/](history/).
 
 ## Biggest cuts
@@ -20,15 +20,14 @@ Window starts 2026-12-14. Source: [history/](history/).
 | digitalocean | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.95 | -50.0% |
 | coreweave | qwen/qwen3.8-27b | 7.85 | 3.95 | -49.7% |
 | openrouter | nvidia/nemotron-3-ultra-550b-a55b | 7.1 | 3.9 | -45.1% |
+| featherless | tencent/hy4-flash | 0.8451 | 0.4695 | -44.4% |
 | doubleword | deepseek/deepseek-v4.1-flash-1017 | 2.47 | 1.43 | -42.1% |
-| openrouter | google/gemma-4-26b-a4b-it | 0.9 | 0.5625 | -37.5% |
 
 ## Biggest rises
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 0.975 | 5.85 | +500.0% |
-| morph | deepseek/deepseek-v4.1-flash-1214 | 1.3 | 7.68 | +490.8% |
 | openai | openai/gpt-6-astra | 80.0 | 320.0 | +300.0% |
 | openai | openai/gpt-6-astra-pro | 80.0 | 320.0 | +300.0% |
 | openai | openai/gpt-6.1-sol | 16.0 | 64.0 | +300.0% |
@@ -41,9 +40,10 @@ Window starts 2026-12-14. Source: [history/](history/).
 | particle-ai | moonshotai/kimi-k3.1-pro | 23.68 | 54.428 | +129.8% |
 | baidu | deepseek/deepseek-v4-pro | 5.4181 | 11.83 | +118.3% |
 | openrouter | ~z-ai/glm-flash-latest | 0.2801 | 0.594 | +112.1% |
+| primeintellect | qwen/qwen3.6-35b-a3b | 1.332 | 2.82 | +111.7% |
 | openrouter | ~deepseek/deepseek-pro-latest | 6.55 | 13.2 | +101.5% |
 
-## New listings (172)
+## New listings (173)
 
 - deepseek: deepseek/deepseek-v4.1-flash-1017 at 3.9
 - modelrun: meta/muse-glimmer-30b at 2.83
@@ -76,7 +76,7 @@ Window starts 2026-12-14. Source: [history/](history/).
 - alibaba: z-ai/glm-5.4 at 16.79
 - openrouter: qwen/qwen3.8-flash-next at 1.65
 
-## Removed listings (125)
+## Removed listings (133)
 
 - relace: deepseek/deepseek-v4-flash
 - nebius: deepseek/deepseek-v4-flash-0731
@@ -119,7 +119,7 @@ Window starts 2026-12-14. Source: [history/](history/).
 | deepseek-v4-1-flash-1017 | 41 | 0.9 | 1.872 | 3.9 | 4.33x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
 | mimo-v2-6-pro | 3 | 2.736 | 3.045 | 11.088 | 4.05x |
-| deepseek-v4-flash-0731 | 14 | 0.56 | 0.8565 | 2.2 | 3.93x |
-| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
+| deepseek-v4-1-flash-1214 | 42 | 0.81 | 1.5112 | 3.25 | 4.01x |
+| deepseek-v4-flash-0731 | 14 | 0.56 | 0.8615 | 2.2 | 3.93x |
 | qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
-| deepseek-v4-1-flash-1214 | 43 | 0.91 | 1.56 | 3.25 | 3.57x |
+| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.041 | 3.61x |
