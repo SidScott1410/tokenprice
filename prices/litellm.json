@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "read_at": "2026-12-22T16:53:16Z",
+  "read_at": "2026-12-22T22:04:41Z",
   "source": "tokenprice",
   "url": "https://github.com/SidScott1410/tokenprice"
  },
@@ -61,11 +61,11 @@
  },
  "openrouter/amazon/ergo-1.0:batch": {
   "cache_read_input_token_cost": 1.5e-08,
-  "input_cost_per_token": 4.39e-07,
+  "input_cost_per_token": 4.85e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 1.322e-06
+  "output_cost_per_token": 1.466e-06
  },
  "openrouter/amazon/ergo-1.0:tee": {
   "cache_read_input_token_cost": 2.8475e-08,
@@ -319,6 +319,14 @@
   "mode": "chat",
   "output_cost_per_token": 2e-05
  },
+ "openrouter/anthropic/claude-opus-5.6:batch": {
+  "cache_read_input_token_cost": 1e-07,
+  "input_cost_per_token": 2e-06,
+  "litellm_provider": "openrouter",
+  "max_input_tokens": 1000000,
+  "mode": "chat",
+  "output_cost_per_token": 1e-05
+ },
  "openrouter/anthropic/claude-opus-5:batch": {
   "cache_read_input_token_cost": 2.5e-07,
   "input_cost_per_token": 2.5e-06,
@@ -382,6 +390,14 @@
   "max_input_tokens": 1000000,
   "mode": "chat",
   "output_cost_per_token": 1e-05
+ },
+ "openrouter/anthropic/claude-sonnet-5.6:batch": {
+  "cache_read_input_token_cost": 5e-08,
+  "input_cost_per_token": 1e-06,
+  "litellm_provider": "openrouter",
+  "max_input_tokens": 1000000,
+  "mode": "chat",
+  "output_cost_per_token": 5e-06
  },
  "openrouter/anthropic/claude-sonnet-5:batch": {
   "cache_read_input_token_cost": 1e-07,
@@ -564,12 +580,12 @@
   "output_cost_per_token": 6.468e-07
  },
  "openrouter/deepseek/deepseek-v4-pro": {
-  "cache_read_input_token_cost": 2e-07,
-  "input_cost_per_token": 8.3669e-07,
+  "cache_read_input_token_cost": 2.1e-07,
+  "input_cost_per_token": 7.0149e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 1.5381e-06
+  "output_cost_per_token": 1.5451e-06
  },
  "openrouter/deepseek/deepseek-v4-pro-0813": {
   "cache_read_input_token_cost": 2.2e-08,
@@ -625,7 +641,7 @@
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 1.1e-07
+  "output_cost_per_token": 1.74e-07
  },
  "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
   "cache_read_input_token_cost": 7.7e-08,
@@ -1016,12 +1032,12 @@
   "output_cost_per_token": 5e-08
  },
  "openrouter/google/gemma-4-26b-a4b-it": {
-  "cache_read_input_token_cost": 3.75e-08,
-  "input_cost_per_token": 7.5e-08,
+  "cache_read_input_token_cost": 3.1875e-08,
+  "input_cost_per_token": 6.375e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 2.25e-07
+  "output_cost_per_token": 1.9125e-07
  },
  "openrouter/google/gemma-4-26b-a4b-it:tee": {
   "cache_read_input_token_cost": 8.64e-09,
@@ -1060,14 +1076,6 @@
   "max_input_tokens": 131072,
   "mode": "chat",
   "output_cost_per_token": 1.5e-07
- },
- "openrouter/inclusionai/ling-3.0-flash": {
-  "cache_read_input_token_cost": 4.2e-09,
-  "input_cost_per_token": 2.1e-08,
-  "litellm_provider": "openrouter",
-  "max_input_tokens": 262144,
-  "mode": "chat",
-  "output_cost_per_token": 6.3e-08
  },
  "openrouter/inclusionai/ling-3.1-flash": {
   "cache_read_input_token_cost": 1.5e-08,
@@ -2916,6 +2924,13 @@
   "mode": "chat",
   "output_cost_per_token": 0.0
  },
+ "openrouter/scaledown/toolcall-fast": {
+  "input_cost_per_token": 4e-08,
+  "litellm_provider": "openrouter",
+  "max_input_tokens": 100000,
+  "mode": "chat",
+  "output_cost_per_token": 0.0
+ },
  "openrouter/stepfun/step-3.7-flash": {
   "cache_read_input_token_cost": 4e-08,
   "input_cost_per_token": 2e-07,
@@ -3247,12 +3262,12 @@
   "output_cost_per_token": 1.92e-06
  },
  "openrouter/z-ai/glm-5.1": {
-  "cache_read_input_token_cost": 1.794e-07,
-  "input_cost_per_token": 9.66e-07,
+  "cache_read_input_token_cost": 2e-07,
+  "input_cost_per_token": 1.25e-06,
   "litellm_provider": "openrouter",
   "max_input_tokens": 204800,
   "mode": "chat",
-  "output_cost_per_token": 3.036e-06
+  "output_cost_per_token": 4e-06
  },
  "openrouter/z-ai/glm-5.1:tee": {
   "cache_read_input_token_cost": 2e-07,
