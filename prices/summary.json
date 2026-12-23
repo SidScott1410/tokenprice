@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-23T10:15:50Z",
- "models": 475,
+ "checked_at": "2026-12-23T17:26:58Z",
+ "models": 476,
  "models_with_spread": 157,
  "providers": 91,
- "read_at": "2026-12-23T10:15:50Z",
+ "read_at": "2026-12-23T17:26:58Z",
  "records": 1972,
  "top_spread_model": "deepseek-v4-1-flash-1214",
- "top_spread_p90_model": "deepseek-v4-1-flash-1214",
- "top_spread_p90_ratio": 6.96,
- "top_spread_ratio": 16.96
+ "top_spread_p90_model": "llama-3-1-8b-instruct",
+ "top_spread_p90_ratio": 6.29,
+ "top_spread_ratio": 14.84
 }
