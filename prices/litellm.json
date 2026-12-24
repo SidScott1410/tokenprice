@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "read_at": "2026-12-24T03:22:32Z",
+  "read_at": "2026-12-24T11:36:54Z",
   "source": "tokenprice",
   "url": "https://github.com/SidScott1410/tokenprice"
  },
@@ -588,12 +588,12 @@
   "output_cost_per_token": 1.5016e-06
  },
  "openrouter/deepseek/deepseek-v4-pro-0813": {
-  "cache_read_input_token_cost": 4.4e-08,
-  "input_cost_per_token": 1.32e-06,
+  "cache_read_input_token_cost": 2.2e-08,
+  "input_cost_per_token": 6.6e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 3.96e-06
+  "output_cost_per_token": 1.98e-06
  },
  "openrouter/deepseek/deepseek-v4.1-flash": {
   "cache_read_input_token_cost": 2e-09,
@@ -628,12 +628,12 @@
   "output_cost_per_token": 1.1e-06
  },
  "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-  "cache_read_input_token_cost": 1e-08,
-  "input_cost_per_token": 1.2e-08,
+  "cache_read_input_token_cost": 1.8e-08,
+  "input_cost_per_token": 2e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 1.2e-07
+  "output_cost_per_token": 1e-07
  },
  "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
   "cache_read_input_token_cost": 1e-09,
@@ -1039,12 +1039,12 @@
   "output_cost_per_token": 1e-07
  },
  "openrouter/google/gemma-4-26b-a4b-it": {
-  "cache_read_input_token_cost": 3.1875e-08,
-  "input_cost_per_token": 6.375e-08,
+  "cache_read_input_token_cost": 3.75e-08,
+  "input_cost_per_token": 7.5e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 1.9125e-07
+  "output_cost_per_token": 2.25e-07
  },
  "openrouter/google/gemma-4-26b-a4b-it:tee": {
   "cache_read_input_token_cost": 8.64e-09,
@@ -1171,12 +1171,11 @@
   "output_cost_per_token": 7.2e-07
  },
  "openrouter/meta-llama/llama-3.1-8b-instruct": {
-  "cache_read_input_token_cost": 2.5e-08,
-  "input_cost_per_token": 5e-08,
+  "input_cost_per_token": 2e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 131072,
   "mode": "chat",
-  "output_cost_per_token": 8e-08
+  "output_cost_per_token": 4e-08
  },
  "openrouter/meta-llama/llama-3.2-3b-instruct": {
   "input_cost_per_token": 5e-08,
@@ -1627,12 +1626,12 @@
   "output_cost_per_token": 4e-07
  },
  "openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
-  "cache_read_input_token_cost": 1e-07,
-  "input_cost_per_token": 2.5e-07,
+  "cache_read_input_token_cost": 6e-08,
+  "input_cost_per_token": 3e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 262144,
   "mode": "chat",
-  "output_cost_per_token": 2e-06
+  "output_cost_per_token": 1.2e-06
  },
  "openrouter/nvidia/nemotron-3.5-lightning": {
   "cache_read_input_token_cost": 5e-09,
@@ -2991,12 +2990,20 @@
   "output_cost_per_token": 1.2505e-06
  },
  "openrouter/tencent/hy4-flash": {
-  "cache_read_input_token_cost": 3e-09,
-  "input_cost_per_token": 7e-08,
+  "cache_read_input_token_cost": 1.5e-09,
+  "input_cost_per_token": 3.5e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 2.81e-07
+  "output_cost_per_token": 1.405e-07
+ },
+ "openrouter/tencent/hy4.1-flash": {
+  "cache_read_input_token_cost": 1.5e-09,
+  "input_cost_per_token": 3.5e-08,
+  "litellm_provider": "openrouter",
+  "max_input_tokens": 1048576,
+  "mode": "chat",
+  "output_cost_per_token": 1.405e-07
  },
  "openrouter/thedrummer/cydonia-24b-v4.1": {
   "cache_read_input_token_cost": 1.5e-07,
@@ -3412,12 +3419,12 @@
   "output_cost_per_token": 1e-05
  },
  "openrouter/~deepseek/deepseek-flash-latest": {
-  "cache_read_input_token_cost": 1e-08,
-  "input_cost_per_token": 1.2e-08,
+  "cache_read_input_token_cost": 1.8e-08,
+  "input_cost_per_token": 2e-08,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 1.2e-07
+  "output_cost_per_token": 1e-07
  },
  "openrouter/~deepseek/deepseek-flash-latest:tee": {
   "cache_read_input_token_cost": 2.1e-09,
@@ -3428,12 +3435,12 @@
   "output_cost_per_token": 1.1e-06
  },
  "openrouter/~deepseek/deepseek-pro-latest": {
-  "cache_read_input_token_cost": 4.4e-08,
-  "input_cost_per_token": 1.32e-06,
+  "cache_read_input_token_cost": 2.2e-08,
+  "input_cost_per_token": 6.6e-07,
   "litellm_provider": "openrouter",
   "max_input_tokens": 1048576,
   "mode": "chat",
-  "output_cost_per_token": 3.96e-06
+  "output_cost_per_token": 1.98e-06
  },
  "openrouter/~deepseek/deepseek-v4-flash-latest": {
   "cache_read_input_token_cost": 1.5e-08,
