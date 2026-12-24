@@ -1,16 +1,16 @@
 # Price moves, last 7 days
 
-Generated 2026-12-24T18:50:37Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-24T23:30:56Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-17. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
+| openrouter | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.32 | -83.6% |
+| openrouter | ~deepseek/deepseek-flash-latest | 1.95 | 0.32 | -83.6% |
 | ionstream | deepseek/deepseek-v4.1-flash-1214 | 2.3 | 0.41 | -82.2% |
 | primalabs | deepseek/deepseek-v4.1-flash-1214 | 1.755 | 0.32 | -81.8% |
-| openrouter | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.372 | -80.9% |
-| openrouter | ~deepseek/deepseek-flash-latest | 1.95 | 0.372 | -80.9% |
 | relace | deepseek/deepseek-v4.1-flash-1214 | 1.52 | 0.32 | -78.9% |
 | tenstorrent | z-ai/glm-5.3 | 8.1 | 2.8 | -65.4% |
 | baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 1.2808 | -65.1% |
@@ -21,7 +21,7 @@ Window starts 2026-12-17. Source: [history/](history/).
 | openrouter | thinkingmachines/inkling-2-mini | 0.78 | 0.3218 | -58.8% |
 | baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.4912 | -58.4% |
 | primeintellect | google/gemma-4-31b-it | 1.205 | 0.586 | -51.4% |
-| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
+| krea | deepseek/deepseek-v4.1-flash-1214 | 2.6 | 1.275 | -51.0% |
 
 ## Biggest rises
 
@@ -39,11 +39,11 @@ Window starts 2026-12-17. Source: [history/](history/).
 | fireworks | z-ai/glm-5.3 | 3.65 | 14.6 | +300.0% |
 | fireworks | z-ai/glm-5.3-flash | 0.4125 | 1.65 | +300.0% |
 | darkbloom | qwen/qwen4-35b-a3b | 0.162 | 0.456 | +181.5% |
-| baseten | deepseek/deepseek-v4.1-flash-1017 | 3.003 | 7.8 | +159.7% |
 | fireworks | deepseek/deepseek-v4.1-flash-1214 | 0.975 | 2.4375 | +150.0% |
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
+| ornn | deepseek/deepseek-v4.1-flash-1214 | 0.409 | 0.99 | +142.1% |
 
-## New listings (195)
+## New listings (196)
 
 - openrouter: qwen/qwen3.5-397b-a17b at 9.45
 - particle-ai: amazon/ergo-1.0 at 10.0
@@ -76,7 +76,7 @@ Window starts 2026-12-17. Source: [history/](history/).
 - tinfoil: deepseek/deepseek-v4.1-flash-1214 at 4.95
 - particle-ai: particle-ai/particle-1 at 1.57
 
-## Removed listings (158)
+## Removed listings (159)
 
 - featherless: amazon/ergo-1.0
 - inferact-vllm: minimax/minimax-m3.1-flash
