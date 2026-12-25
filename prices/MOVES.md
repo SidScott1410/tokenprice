@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-25T06:15:32Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-25T14:02:59Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-18. Source: [history/](history/).
 
 ## Biggest cuts
@@ -20,13 +20,14 @@ Window starts 2026-12-18. Source: [history/](history/).
 | openrouter | thinkingmachines/inkling-2-mini | 0.78 | 0.3218 | -58.8% |
 | openrouter | qwen/qwen4-35b-a3b | 1.14 | 0.47 | -58.8% |
 | krea | deepseek/deepseek-v4.1-flash-1214 | 2.6 | 1.275 | -51.0% |
-| digitalocean | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.95 | -50.0% |
-| particle-ai | deepseek/deepseek-v4.1-flash-1214 | 2.75 | 1.4075 | -48.8% |
+| deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 
 ## Biggest rises
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
+| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 1.12 | 7.511 | +570.6% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 0.975 | 5.85 | +500.0% |
 | together | deepseek/deepseek-v4.1-flash-1214 | 0.78 | 3.12 | +300.0% |
 | openai | openai/gpt-6-astra | 80.0 | 320.0 | +300.0% |
@@ -41,9 +42,8 @@ Window starts 2026-12-18. Source: [history/](history/).
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
 | primeintellect | qwen/qwen3.6-35b-a3b | 1.209 | 2.82 | +133.3% |
 | openrouter | openai/gpt-oss-120b | 0.547 | 1.17 | +113.9% |
-| fireworks | deepseek/deepseek-v4.1-flash | 1.95 | 3.9 | +100.0% |
 
-## New listings (183)
+## New listings (193)
 
 - openrouter: deepseek/deepseek-v3.2 at 1.4
 - hyperbolic: deepseek/deepseek-v4.1-flash-1017 at 0.91
@@ -76,7 +76,7 @@ Window starts 2026-12-18. Source: [history/](history/).
 - chutes: qwen/qwen3.8-27b:tee at 4.755
 - chutes: qwen/qwen4-35b-a3b at 0.696
 
-## Removed listings (135)
+## Removed listings (141)
 
 - tinfoil: deepseek/deepseek-v4.1-flash-1214
 - hyperbolic: z-ai/glm-5.3-flash
@@ -118,8 +118,8 @@ Window starts 2026-12-18. Source: [history/](history/).
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | gpt-oss-120b | 15 | 0.54 | 1.232 | 2.6 | 4.81x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| deepseek-v4-flash-0731 | 13 | 0.56 | 0.89 | 2.2 | 3.93x |
+| deepseek-v4-1-flash-1017 | 39 | 0.9 | 1.65 | 3.67 | 4.08x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
 | beam-1-0-501b-a23b | 5 | 1.325 | 4.0 | 5.0 | 3.77x |
 | qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
-| deepseek-v4-1-flash-1017 | 39 | 0.9 | 1.69 | 3.25 | 3.61x |
+| deepseek-v4-1-flash | 18 | 1.12 | 2.1075 | 3.9 | 3.48x |

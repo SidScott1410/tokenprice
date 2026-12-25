@@ -340,8 +340,8 @@
    "cheapest": "relace",
    "dearest": "parasail",
    "max_blended_per_m": 3.9,
-   "median_blended_per_m": 2.2575,
-   "median_x": 3.01,
+   "median_blended_per_m": 2.1075,
+   "median_x": 2.81,
    "min_blended_per_m": 0.75,
    "n": 18,
    "p10_blended_per_m": 1.12,
@@ -352,17 +352,17 @@
   },
   "deepseek-v4-1-flash-1017": {
    "cheapest": "deepinfra",
-   "dearest": "parasail",
-   "max_blended_per_m": 3.9,
-   "median_blended_per_m": 1.69,
-   "median_x": 2.16,
+   "dearest": "baseten",
+   "max_blended_per_m": 5.07,
+   "median_blended_per_m": 1.65,
+   "median_x": 2.1,
    "min_blended_per_m": 0.784,
    "n": 39,
    "p10_blended_per_m": 0.9,
-   "p90_blended_per_m": 3.25,
-   "ratio": 4.97,
-   "ratio_p90": 4.15,
-   "ratio_p90_p10": 3.61
+   "p90_blended_per_m": 3.67,
+   "ratio": 6.47,
+   "ratio_p90": 4.68,
+   "ratio_p90_p10": 4.08
   },
   "deepseek-v4-1-flash-1017:batch": {
    "cheapest": "together",
@@ -396,15 +396,15 @@
    "cheapest": "primalabs",
    "dearest": "chutes",
    "max_blended_per_m": 4.75,
-   "median_blended_per_m": 1.1975,
-   "median_x": 3.74,
+   "median_blended_per_m": 1.225,
+   "median_x": 3.83,
    "min_blended_per_m": 0.32,
-   "n": 48,
-   "p10_blended_per_m": 0.695,
-   "p90_blended_per_m": 2.5025,
+   "n": 49,
+   "p10_blended_per_m": 0.7508,
+   "p90_blended_per_m": 1.95,
    "ratio": 14.84,
-   "ratio_p90": 7.82,
-   "ratio_p90_p10": 3.6
+   "ratio_p90": 6.09,
+   "ratio_p90_p10": 2.6
   },
   "deepseek-v4-1-flash-1214:batch": {
    "cheapest": "sail-research",
@@ -464,17 +464,17 @@
   },
   "deepseek-v4-flash-0731": {
    "cheapest": "deepinfra",
-   "dearest": "alibaba",
-   "max_blended_per_m": 3.52,
+   "dearest": "siliconflow",
+   "max_blended_per_m": 2.2,
    "median_blended_per_m": 0.89,
    "median_x": 1.85,
    "min_blended_per_m": 0.48,
    "n": 13,
    "p10_blended_per_m": 0.56,
-   "p90_blended_per_m": 2.2,
-   "ratio": 7.33,
-   "ratio_p90": 4.58,
-   "ratio_p90_p10": 3.93
+   "p90_blended_per_m": 1.76,
+   "ratio": 4.58,
+   "ratio_p90": 3.67,
+   "ratio_p90_p10": 3.14
   },
   "deepseek-v4-pro": {
    "cheapest": "relace",
@@ -491,32 +491,32 @@
    "ratio_p90_p10": 2.19
   },
   "deepseek-v4-pro-0813": {
-   "cheapest": "deepinfra",
-   "dearest": "deepseek",
+   "cheapest": "alibaba",
+   "dearest": "siliconflow",
    "max_blended_per_m": 13.2,
-   "median_blended_per_m": 13.2,
-   "median_x": 1.81,
-   "min_blended_per_m": 7.28,
+   "median_blended_per_m": 13.175,
+   "median_x": 2.27,
+   "min_blended_per_m": 5.808,
    "n": 12,
-   "p10_blended_per_m": 10.65,
+   "p10_blended_per_m": 6.6,
    "p90_blended_per_m": 13.2,
-   "ratio": 1.81,
-   "ratio_p90": 1.81,
-   "ratio_p90_p10": 1.24
+   "ratio": 2.27,
+   "ratio_p90": 2.27,
+   "ratio_p90_p10": 2.0
   },
   "ergo-1-0": {
-   "cheapest": "chutes",
+   "cheapest": "inferencenet",
    "dearest": "amazon-bedrock",
    "max_blended_per_m": 10.0,
    "median_blended_per_m": 10.0,
-   "median_x": 1.14,
-   "min_blended_per_m": 8.8,
+   "median_x": 1.39,
+   "min_blended_per_m": 7.2,
    "n": 9,
-   "p10_blended_per_m": 9.0,
+   "p10_blended_per_m": 8.8,
    "p90_blended_per_m": 10.0,
-   "ratio": 1.14,
-   "ratio_p90": 1.14,
-   "ratio_p90_p10": 1.11
+   "ratio": 1.39,
+   "ratio_p90": 1.39,
+   "ratio_p90_p10": 1.14
   },
   "gemini-3-1-flash-image": {
    "cheapest": "google-ai-studio",
@@ -931,12 +931,12 @@
    "median_blended_per_m": 1.32,
    "median_x": 3.2,
    "min_blended_per_m": 0.4125,
-   "n": 35,
-   "p10_blended_per_m": 0.7635,
-   "p90_blended_per_m": 1.91,
+   "n": 34,
+   "p10_blended_per_m": 0.79,
+   "p90_blended_per_m": 1.66,
    "ratio": 6.0,
-   "ratio_p90": 4.63,
-   "ratio_p90_p10": 2.5
+   "ratio_p90": 4.02,
+   "ratio_p90_p10": 2.1
   },
   "glm-5-3-flash:batch": {
    "cheapest": "together",
@@ -1632,11 +1632,11 @@
    "median_x": 1.94,
    "min_blended_per_m": 15.685,
    "n": 28,
-   "p10_blended_per_m": 22.4,
+   "p10_blended_per_m": 22.7,
    "p90_blended_per_m": 36.8,
    "ratio": 4.08,
    "ratio_p90": 2.35,
-   "ratio_p90_p10": 1.64
+   "ratio_p90_p10": 1.62
   },
   "kimi-k3-1-pro:batch": {
    "cheapest": "morph",
@@ -2160,10 +2160,10 @@
    "cheapest": "darkbloom",
    "dearest": "alibaba",
    "max_blended_per_m": 1.14,
-   "median_blended_per_m": 1.125,
-   "median_x": 2.47,
+   "median_blended_per_m": 1.11,
+   "median_x": 2.43,
    "min_blended_per_m": 0.456,
-   "n": 16,
+   "n": 17,
    "p10_blended_per_m": 0.57,
    "p90_blended_per_m": 1.14,
    "ratio": 2.5,
@@ -2213,5 +2213,5 @@
    "ratio_p90_p10": 1.0
   }
  },
- "read_at": "2026-12-25T06:15:32Z"
+ "read_at": "2026-12-25T14:02:59Z"
 }
