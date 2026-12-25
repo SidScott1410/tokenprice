@@ -1,33 +1,32 @@
 # Price moves, last 7 days
 
-Generated 2026-12-25T14:02:59Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-25T19:55:05Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-18. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
+| openrouter | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.32 | -83.6% |
+| openrouter | ~deepseek/deepseek-flash-latest | 1.95 | 0.32 | -83.6% |
 | primalabs | deepseek/deepseek-v4.1-flash-1214 | 1.755 | 0.32 | -81.8% |
 | relace | deepseek/deepseek-v4.1-flash-1214 | 1.52 | 0.32 | -78.9% |
-| openrouter | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.643 | -67.0% |
-| openrouter | ~deepseek/deepseek-flash-latest | 1.95 | 0.643 | -67.0% |
 | tenstorrent | z-ai/glm-5.3 | 8.1 | 2.8 | -65.4% |
 | ionstream | deepseek/deepseek-v4.1-flash-1214 | 1.16 | 0.41 | -64.7% |
 | ionstream | z-ai/glm-5.3-flash | 2.44 | 0.89 | -63.5% |
 | relace | deepseek/deepseek-v4.1-flash | 2.54 | 0.93 | -63.4% |
 | primeintellect | google/gemma-4-31b-it | 1.119 | 0.414 | -63.0% |
 | openrouter | google/gemma-3-27b-it | 1.43 | 0.56 | -60.8% |
+| openrouter | deepseek/deepseek-v4.1-flash | 1.9 | 0.77 | -59.5% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.78 | 0.3218 | -58.8% |
 | openrouter | qwen/qwen4-35b-a3b | 1.14 | 0.47 | -58.8% |
 | krea | deepseek/deepseek-v4.1-flash-1214 | 2.6 | 1.275 | -51.0% |
-| deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
-| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
+| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
 
 ## Biggest rises
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| inferencenet | deepseek/deepseek-v4.1-flash-1214 | 1.12 | 7.511 | +570.6% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 0.975 | 5.85 | +500.0% |
 | together | deepseek/deepseek-v4.1-flash-1214 | 0.78 | 3.12 | +300.0% |
 | openai | openai/gpt-6-astra | 80.0 | 320.0 | +300.0% |
@@ -36,14 +35,15 @@ Window starts 2026-12-18. Source: [history/](history/).
 | openai | openai/gpt-6.1-sol-pro | 16.0 | 64.0 | +300.0% |
 | fireworks | z-ai/glm-5.3 | 3.65 | 14.6 | +300.0% |
 | fireworks | z-ai/glm-5.3-flash | 0.4125 | 1.65 | +300.0% |
+| baseten | deepseek/deepseek-v4.1-flash-1017 | 3.003 | 10.14 | +237.7% |
 | primalabs | xiaomi/mimo-v2.6-pro | 5.544 | 18.48 | +233.3% |
+| relace | deepseek/deepseek-v4.1-flash-1214 | 0.41 | 1.3 | +217.1% |
 | darkbloom | qwen/qwen4-35b-a3b | 0.162 | 0.456 | +181.5% |
 | fireworks | deepseek/deepseek-v4.1-flash-1214 | 0.9375 | 2.4375 | +160.0% |
+| baseten | deepseek/deepseek-v4.1-flash-1214 | 3.25 | 8.45 | +160.0% |
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
-| primeintellect | qwen/qwen3.6-35b-a3b | 1.209 | 2.82 | +133.3% |
-| openrouter | openai/gpt-oss-120b | 0.547 | 1.17 | +113.9% |
 
-## New listings (193)
+## New listings (194)
 
 - openrouter: deepseek/deepseek-v3.2 at 1.4
 - hyperbolic: deepseek/deepseek-v4.1-flash-1017 at 0.91
@@ -76,7 +76,7 @@ Window starts 2026-12-18. Source: [history/](history/).
 - chutes: qwen/qwen3.8-27b:tee at 4.755
 - chutes: qwen/qwen4-35b-a3b at 0.696
 
-## Removed listings (141)
+## Removed listings (149)
 
 - tinfoil: deepseek/deepseek-v4.1-flash-1214
 - hyperbolic: z-ai/glm-5.3-flash
@@ -116,10 +116,10 @@ Window starts 2026-12-18. Source: [history/](history/).
 | mimo-v2-6-pro | 4 | 2.584 | 2.8905 | 18.48 | 7.15x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| gpt-oss-120b | 15 | 0.54 | 1.232 | 2.6 | 4.81x |
+| gpt-oss-120b | 15 | 0.54 | 1.32 | 2.6 | 4.81x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| deepseek-v4-1-flash-1017 | 39 | 0.9 | 1.65 | 3.67 | 4.08x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
+| deepseek-v4-1-flash-1017 | 38 | 0.855 | 1.625 | 3.25 | 3.8x |
 | beam-1-0-501b-a23b | 5 | 1.325 | 4.0 | 5.0 | 3.77x |
 | qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
 | deepseek-v4-1-flash | 18 | 1.12 | 2.1075 | 3.9 | 3.48x |
