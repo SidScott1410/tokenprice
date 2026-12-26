@@ -2,7 +2,7 @@
 <rect width="920" height="480" fill="#ffffff" rx="6"/>
 <text x="260" y="20" font-size="15" font-weight="600">Same model, different sellers</text>
 <text x="260" y="38" opacity=".65">Blended USD per M tokens (input + 3 × output), log scale. Dot = seller, bar = median, right = dearest/cheapest.</text>
-<text x="872" y="20" text-anchor="end" opacity=".5">2026-12-26T13:17:09Z</text>
+<text x="872" y="20" text-anchor="end" opacity=".5">2026-12-26T18:13:38Z</text>
 <text x="14" y="38" opacity=".5">sellers</text>
 <line x1="260.0" x2="260.0" y1="50" y2="454" stroke="#000" stroke-opacity=".12"/>
 <text x="260.0" y="470" text-anchor="middle" opacity=".65">$0.1</text>
@@ -31,6 +31,7 @@
 <circle cx="461.8" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="461.8" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="461.8" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="461.8" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="462.2" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="466.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="470.2" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -49,7 +50,6 @@
 <circle cx="497.7" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="503.4" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="503.4" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="503.4" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="506.7" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="507.0" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="520.9" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -57,14 +57,14 @@
 <circle cx="523.2" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="523.2" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="531.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="545.3" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="556.5" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="559.1" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="575.2" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="584.6" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="591.7" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="602.0" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="683.0" cy="69.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<line x1="487.2" x2="487.2" y1="61.0" y2="77.0" stroke="#d6453b" stroke-width="2.5"/>
+<line x1="485.5" x2="485.5" y1="61.0" y2="77.0" stroke="#d6453b" stroke-width="2.5"/>
 <text x="691.0" y="73.0" opacity=".65">37.0x</text>
 <line x1="260" x2="872" y1="95.0" y2="95.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="99.0" text-anchor="end">deepseek-v4-1-flash-1017</text>
@@ -100,7 +100,6 @@
 <circle cx="548.7" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="553.6" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="556.5" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="561.4" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="564.8" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="568.4" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="575.2" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -108,8 +107,9 @@
 <circle cx="584.6" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="584.6" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="584.6" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="607.8" cy="95.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <line x1="510.5" x2="510.5" y1="87.0" y2="103.0" stroke="#d6453b" stroke-width="2.5"/>
-<text x="592.6" y="99.0" opacity=".65">5.0x</text>
+<text x="615.8" y="99.0" opacity=".65">6.5x</text>
 <line x1="260" x2="872" y1="121.0" y2="121.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="125.0" text-anchor="end">glm-5-3-flash</text>
 <text x="30" y="125.0" text-anchor="end" opacity=".5">34</text>
@@ -124,7 +124,6 @@
 <circle cx="470.2" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="474.0" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="484.5" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="485.2" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="487.2" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="488.6" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="488.6" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -146,17 +145,18 @@
 <circle cx="508.9" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="521.3" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="527.6" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="531.6" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="544.3" cy="121.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<line x1="488.9" x2="488.9" y1="113.0" y2="129.0" stroke="#d6453b" stroke-width="2.5"/>
+<line x1="491.6" x2="491.6" y1="113.0" y2="129.0" stroke="#d6453b" stroke-width="2.5"/>
 <text x="552.3" y="125.0" opacity=".65">6.0x</text>
 <line x1="260" x2="872" y1="147.0" y2="147.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="151.0" text-anchor="end">kimi-k3-1-pro</text>
-<text x="30" y="151.0" text-anchor="end" opacity=".5">29</text>
+<text x="30" y="151.0" text-anchor="end" opacity=".5">31</text>
 <circle cx="689.1" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="693.6" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="709.6" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="731.7" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="740.4" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="740.5" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="724.4" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="740.2" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="746.7" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="747.9" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="747.9" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -177,11 +177,13 @@
 <circle cx="771.1" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="771.1" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="771.1" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="771.1" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="771.1" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="783.4" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="783.4" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="787.6" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="832.5" cy="147.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<line x1="766.5" x2="766.5" y1="139.0" y2="155.0" stroke="#d6453b" stroke-width="2.5"/>
+<line x1="770.4" x2="770.4" y1="139.0" y2="155.0" stroke="#d6453b" stroke-width="2.5"/>
 <text x="840.5" y="151.0" opacity=".65">5.0x</text>
 <line x1="260" x2="872" y1="173.0" y2="173.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="177.0" text-anchor="end">glm-5-3</text>
@@ -204,7 +206,6 @@
 <circle cx="665.8" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="665.8" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="676.4" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="678.4" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="681.8" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="687.1" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="692.2" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
@@ -215,8 +216,9 @@
 <circle cx="701.5" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="701.5" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="717.7" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="724.8" cy="173.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <line x1="665.8" x2="665.8" y1="165.0" y2="181.0" stroke="#d6453b" stroke-width="2.5"/>
-<text x="725.7" y="177.0" opacity=".65">6.3x</text>
+<text x="732.8" y="177.0" opacity=".65">6.8x</text>
 <line x1="260" x2="872" y1="199.0" y2="199.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="203.0" text-anchor="end">qwen3-8-27b</text>
 <text x="30" y="203.0" text-anchor="end" opacity=".5">21</text>
@@ -392,15 +394,15 @@
 <circle cx="442.0" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="444.2" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="477.9" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
+<circle cx="482.5" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="488.6" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="523.2" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="523.2" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<circle cx="528.9" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="539.7" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="543.8" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="548.7" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
 <circle cx="561.0" cy="381.0" r="4" fill="#3b6fd6" fill-opacity=".55"/>
-<line x1="488.6" x2="488.6" y1="373.0" y2="389.0" stroke="#d6453b" stroke-width="2.5"/>
+<line x1="482.5" x2="482.5" y1="373.0" y2="389.0" stroke="#d6453b" stroke-width="2.5"/>
 <text x="569.0" y="385.0" opacity=".65">6.2x</text>
 <line x1="260" x2="872" y1="407.0" y2="407.0" stroke="#000" stroke-opacity=".06"/>
 <text x="250" y="411.0" text-anchor="end">glm-5-2</text>
