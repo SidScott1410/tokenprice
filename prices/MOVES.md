@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-26T00:08:42Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-26T06:03:16Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-19. Source: [history/](history/).
 
 ## Biggest cuts
@@ -14,14 +14,14 @@ Window starts 2026-12-19. Source: [history/](history/).
 | tenstorrent | z-ai/glm-5.3 | 8.1 | 2.8 | -65.4% |
 | ionstream | deepseek/deepseek-v4.1-flash-1214 | 1.16 | 0.41 | -64.7% |
 | thinking-machines | z-ai/glm-5.4 | 9.18 | 3.24 | -64.7% |
+| primeintellect | google/gemma-4-31b-it | 1.176 | 0.417 | -64.5% |
 | relace | deepseek/deepseek-v4.1-flash | 2.54 | 0.93 | -63.4% |
+| pareto-inference | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.7137 | -63.4% |
 | openrouter | google/gemma-3-27b-it | 1.43 | 0.56 | -60.8% |
-| openrouter | deepseek/deepseek-v4.1-flash | 1.9 | 0.77 | -59.5% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.78 | 0.3218 | -58.8% |
 | openrouter | ~z-ai/glm-flash-latest | 1.91 | 0.825 | -56.8% |
 | openrouter | z-ai/glm-5.3-flash | 1.91 | 0.825 | -56.8% |
 | alibaba | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.808 | -56.0% |
-| primeintellect | google/gemma-4-31b-it | 1.176 | 0.533 | -54.7% |
 
 ## Biggest rises
 
@@ -35,22 +35,21 @@ Window starts 2026-12-19. Source: [history/](history/).
 | openai | openai/gpt-6.1-sol-pro | 16.0 | 64.0 | +300.0% |
 | fireworks | z-ai/glm-5.3 | 3.65 | 14.6 | +300.0% |
 | fireworks | z-ai/glm-5.3-flash | 0.4125 | 1.65 | +300.0% |
+| tenstorrent | deepseek/deepseek-v4.1-flash-1214 | 1.0 | 3.9 | +290.0% |
 | primalabs | xiaomi/mimo-v2.6-pro | 5.544 | 18.48 | +233.3% |
 | baidu | deepseek/deepseek-v4.1-flash-1017 | 1.2808 | 3.67 | +186.5% |
 | darkbloom | qwen/qwen4-35b-a3b | 0.162 | 0.456 | +181.5% |
 | fireworks | deepseek/deepseek-v4.1-flash-1214 | 0.9375 | 2.4375 | +160.0% |
+| baseten | deepseek/deepseek-v4.1-flash-1214 | 3.25 | 8.45 | +160.0% |
 | fireworks | moonshotai/kimi-k3.1-pro | 16.0 | 40.0 | +150.0% |
-| baidu | deepseek/deepseek-v4-pro-0813 | 5.4912 | 13.2 | +140.4% |
-| baidu | z-ai/glm-5.2 | 6.2926 | 14.6 | +132.0% |
 
-## New listings (159)
+## New listings (166)
 
 - openrouter: qwen/qwen4-35b-a3b at 0.47
 - openrouter: qwen/qwen4-35b-a3b:tee at 0.554
 - openrouter: qwen/qwen3.8-27b at 5.94
 - openrouter: google/gemma-4-26b-a4b-it:tee at 0.383
 - openrouter: google/gemma-4-31b-it:tee at 0.984
-- anyscale: deepseek/deepseek-v4.1-flash-1017 at 1.872
 - cohere: google/gemma-4-26b-a4b-it:tee at 0.383
 - cohere: google/gemma-4-31b-it:tee at 0.984
 - cohere: qwen/qwen4-35b-a3b:tee at 0.554
@@ -68,15 +67,16 @@ Window starts 2026-12-19. Source: [history/](history/).
 - inferact-vllm: qwen/qwen3.8-27b at 4.94
 - morph: qwen/qwen4-35b-a3b:batch at 0.57
 - streamlake: xiaomi/mimo-v2.6-flash at 0.98
-- tenstorrent: deepseek/deepseek-v4.1-flash-1214 at 1.0
 - perplexity: deepseek/deepseek-v4.1-flash-1214 at 1.365
 - deepinfra: meta/muse-glimmer-1.5 at 3.9
 - makora: qwen/qwen4-35b-a3b at 1.08
 - openrouter: amazon/ergo-1.0 at 10.0
 - primeintellect: deepseek/deepseek-v4.1-flash-1017 at 2.2358
 - openrouter: z-ai/glm-5.1:tee at 13.25
+- cloudflare: thinkingmachines/inkling-2-small at 3.3
+- chutes: z-ai/glm-5.1 at 13.25
 
-## Removed listings (130)
+## Removed listings (131)
 
 - openrouter: google/gemma-4-31b-it:tee
 - tenstorrent: deepseek/deepseek-v4.1-flash-1214
@@ -116,10 +116,10 @@ Window starts 2026-12-19. Source: [history/](history/).
 | mimo-v2-6-pro | 4 | 2.584 | 2.8905 | 18.48 | 7.15x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| gpt-oss-120b | 15 | 0.54 | 1.232 | 2.6 | 4.81x |
-| deepseek-v4-1-flash-1017 | 39 | 0.855 | 1.65 | 3.67 | 4.29x |
+| gpt-oss-120b | 15 | 0.54 | 1.32 | 2.6 | 4.81x |
+| hy4-1-flash | 3 | 0.4565 | 0.7304 | 1.95 | 4.27x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| deepseek-v4-1-flash-1017 | 40 | 0.89 | 1.67 | 3.67 | 4.12x |
+| deepseek-v4-1-flash-1214 | 50 | 0.7508 | 1.3 | 2.925 | 3.9x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
 | qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
-| deepseek-v4-1-flash | 18 | 1.12 | 2.1075 | 3.9 | 3.48x |
-| gemma-4-31b-it:tee | 3 | 0.984 | 1.23 | 3.4 | 3.46x |
