@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-27T16:18:08Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-27T21:28:52Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-20. Source: [history/](history/).
 
 ## Biggest cuts
@@ -8,6 +8,8 @@ Window starts 2026-12-20. Source: [history/](history/).
 | provider | model | from | to | change |
 |---|---|---|---|---|
 | primalabs | deepseek/deepseek-v4.1-flash-1214 | 1.56 | 0.32 | -79.5% |
+| openrouter | deepseek/deepseek-v4.1-flash-1214 | 1.414 | 0.32 | -77.4% |
+| openrouter | ~deepseek/deepseek-flash-latest | 1.414 | 0.32 | -77.4% |
 | tenstorrent | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.3 | -66.7% |
 | primeintellect | google/gemma-4-31b-it | 1.205 | 0.417 | -65.4% |
 | ionstream | deepseek/deepseek-v4.1-flash-1214 | 1.16 | 0.41 | -64.7% |
@@ -17,11 +19,9 @@ Window starts 2026-12-20. Source: [history/](history/).
 | openrouter | ~z-ai/glm-flash-latest | 1.91 | 0.825 | -56.8% |
 | openrouter | z-ai/glm-5.3-flash | 1.91 | 0.825 | -56.8% |
 | alibaba | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.808 | -56.0% |
-| morph | deepseek/deepseek-v4.1-flash-1214 | 1.3 | 0.637 | -51.0% |
-| openrouter | deepseek/deepseek-v4.1-flash-1214:batch | 0.645 | 0.32 | -50.4% |
-| morph | deepseek/deepseek-v4.1-flash-1214:batch | 0.645 | 0.32 | -50.4% |
 | openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
 | alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.76 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 
 ## Biggest rises
 
@@ -41,9 +41,9 @@ Window starts 2026-12-20. Source: [history/](history/).
 | openrouter | tencent/hy4.1-flash:tee | 1.95 | 7.8 | +300.0% |
 | chutes | tencent/hy4.1-flash | 1.95 | 7.8 | +300.0% |
 | chutes | tencent/hy4.1-flash:tee | 1.95 | 7.8 | +300.0% |
-| primalabs | xiaomi/mimo-v2.6-pro | 5.544 | 18.48 | +233.3% |
+| baseten | deepseek/deepseek-v4.1-flash-1017 | 3.003 | 10.14 | +237.7% |
 
-## New listings (174)
+## New listings (175)
 
 - openrouter: amazon/ergo-1.0 at 10.0
 - primeintellect: deepseek/deepseek-v4.1-flash-1017 at 2.2358
@@ -76,7 +76,7 @@ Window starts 2026-12-20. Source: [history/](history/).
 - azure: anthropic/claude-opus-5.6 at 64.0
 - anthropic: anthropic/claude-opus-5.6 at 64.0
 
-## Removed listings (143)
+## Removed listings (145)
 
 - doubleword: deepseek/deepseek-v4.1-flash-1214
 - doubleword: deepseek/deepseek-v4.1-flash-1214
@@ -118,8 +118,8 @@ Window starts 2026-12-20. Source: [history/](history/).
 | mimo-v2-6-pro | 4 | 2.584 | 2.8905 | 18.48 | 7.15x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| gpt-oss-120b | 16 | 0.547 | 1.47 | 2.6 | 4.75x |
+| gpt-oss-120b | 16 | 0.547 | 1.276 | 2.6 | 4.75x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| deepseek-v4-1-flash-1017 | 38 | 0.9 | 1.692 | 3.67 | 4.08x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
 | qwen3-5-9b | 6 | 0.23 | 0.495 | 0.85 | 3.7x |
-| deepseek-v4-1-flash-1017 | 38 | 0.9 | 1.67 | 3.25 | 3.61x |
