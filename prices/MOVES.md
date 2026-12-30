@@ -1,12 +1,13 @@
 # Price moves, last 7 days
 
-Generated 2026-12-30T17:42:50Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-30T23:41:20Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-23. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
+| morph | z-ai/glm-5.4 | 14.32 | 3.82 | -73.3% |
 | baidu | deepseek/deepseek-v4.1-flash-1214 | 1.365 | 0.39 | -71.4% |
 | morph | deepseek/deepseek-v4.1-flash-1017 | 1.68 | 0.553 | -67.1% |
 | baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 1.2808 | -65.1% |
@@ -15,13 +16,12 @@ Window starts 2026-12-23. Source: [history/](history/).
 | openrouter | thinkingmachines/inkling-2-mini | 0.78 | 0.3218 | -58.8% |
 | baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.7948 | -56.1% |
 | openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.76 | -50.0% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.17 | -50.0% |
 | deepseek | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.95 | -50.0% |
 | minimax | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
-| dekallm | qwen/qwen4-35b-a3b | 1.14 | 0.57 | -50.0% |
-| venice | xiaomi/mimo-v2.6-flash | 0.98 | 0.49 | -50.0% |
 
 ## Biggest rises
 
@@ -43,7 +43,7 @@ Window starts 2026-12-23. Source: [history/](history/).
 | chutes | tencent/hy4.1-flash | 1.95 | 7.8 | +300.0% |
 | chutes | tencent/hy4.1-flash:tee | 1.95 | 7.8 | +300.0% |
 
-## New listings (142)
+## New listings (140)
 
 - openrouter: google/gemini-nano-banana-3:batch at 12.0
 - openrouter: openai/gpt-5.6-sol at 104.5
@@ -69,14 +69,14 @@ Window starts 2026-12-23. Source: [history/](history/).
 - openrouter: ~deepseek/deepseek-flash-latest:tee at 3.51
 - krea: deepseek/deepseek-v4.1-flash-1017 at 1.46
 - confidential-ai: deepseek/deepseek-v4.1-flash-1017:tee at 3.51
-- perplexity: deepseek/deepseek-v4.1-flash-1214 at 1.365
 - inworld: deepseek/deepseek-v4.1-flash-1214 at 1.365
 - alchemy: deepseek/deepseek-v4.1-flash-1214 at 2.73
 - confidential-ai: deepseek/deepseek-v4.1-flash-1214:tee at 3.51
 - azure: meta/muse-ember-1.1 at 1.12
 - azure: meta/muse-spark-1.3 at 14.0
+- azure: meta/muse-wonder at 64.0
 
-## Removed listings (140)
+## Removed listings (142)
 
 - openrouter: scaledown/toolcall-fast
 - digitalocean: deepseek/deepseek-v4-flash-0731
@@ -118,8 +118,8 @@ Window starts 2026-12-23. Source: [history/](history/).
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | mimo-v2-6-flash | 4 | 0.49 | 0.98 | 2.65 | 5.41x |
-| gpt-oss-120b | 16 | 0.547 | 1.276 | 2.6 | 4.75x |
-| deepseek-v4-1-flash-1017 | 35 | 0.825 | 1.55 | 3.9 | 4.73x |
+| gpt-oss-120b | 16 | 0.547 | 1.47 | 2.6 | 4.75x |
+| deepseek-v4-1-flash-1214 | 48 | 0.602 | 1.128 | 2.6 | 4.32x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| deepseek-v4-1-flash-1017 | 35 | 0.825 | 1.55 | 3.25 | 3.94x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
-| deepseek-v4-1-flash-1214 | 48 | 0.67 | 1.128 | 2.5025 | 3.74x |
