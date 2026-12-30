@@ -1,17 +1,17 @@
 # Price moves, last 7 days
 
-Generated 2026-12-30T01:54:17Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-30T09:26:00Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-23. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| baidu | deepseek/deepseek-v4.1-flash-1214 | 1.365 | 0.195 | -85.7% |
+| morph | deepseek/deepseek-v4.1-flash-1017 | 1.68 | 0.534 | -68.2% |
 | pareto-inference | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.7137 | -63.4% |
-| morph | deepseek/deepseek-v4.1-flash-1017 | 1.68 | 0.639 | -62.0% |
 | venice | tencent/hy4 | 10.4213 | 4.1685 | -60.0% |
 | openrouter | thinkingmachines/inkling-2-mini | 0.78 | 0.3218 | -58.8% |
+| baidu | deepseek/deepseek-v4.1-flash-1214 | 1.365 | 0.585 | -57.1% |
 | dekallm | qwen/qwen4-35b-a3b | 1.14 | 0.57 | -50.0% |
 | venice | xiaomi/mimo-v2.6-flash | 0.98 | 0.49 | -50.0% |
 | openrouter | cognitivecomputations/dolphin-mistral-24b-venice-edition | 2.9 | 1.45 | -50.0% |
@@ -21,7 +21,7 @@ Window starts 2026-12-23. Source: [history/](history/).
 | wafer | deepseek/deepseek-v4.1-flash-1017 | 1.705 | 0.94 | -44.9% |
 | ionstream | deepseek/deepseek-v4.1-flash-1214 | 0.71 | 0.41 | -42.3% |
 | inferencenet | z-ai/glm-5.4 | 13.95 | 8.1 | -41.9% |
-| baseten | z-ai/glm-5.3 | 18.98 | 11.242 | -40.8% |
+| baseten | z-ai/glm-5.3-flash | 2.145 | 1.2705 | -40.8% |
 
 ## Biggest rises
 
@@ -43,7 +43,7 @@ Window starts 2026-12-23. Source: [history/](history/).
 | chutes | tencent/hy4.1-flash | 1.95 | 7.8 | +300.0% |
 | chutes | tencent/hy4.1-flash:tee | 1.95 | 7.8 | +300.0% |
 
-## New listings (140)
+## New listings (141)
 
 - openrouter: google/gemini-nano-banana-3:batch at 12.0
 - openrouter: openai/gpt-5.6-sol at 104.5
@@ -76,7 +76,7 @@ Window starts 2026-12-23. Source: [history/](history/).
 - azure: meta/muse-ember-1.1 at 1.12
 - azure: meta/muse-spark-1.3 at 14.0
 
-## Removed listings (131)
+## Removed listings (136)
 
 - openrouter: scaledown/toolcall-fast
 - digitalocean: deepseek/deepseek-v4-flash-0731
@@ -118,8 +118,8 @@ Window starts 2026-12-23. Source: [history/](history/).
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | mimo-v2-6-flash | 4 | 0.49 | 0.98 | 2.65 | 5.41x |
-| deepseek-v4-1-flash-1214 | 49 | 0.695 | 1.17 | 3.51 | 5.05x |
-| gpt-oss-120b | 16 | 0.547 | 1.276 | 2.6 | 4.75x |
-| deepseek-v4-1-flash-1017 | 35 | 0.825 | 1.6 | 3.9 | 4.73x |
+| gpt-oss-120b | 16 | 0.547 | 1.47 | 2.6 | 4.75x |
+| deepseek-v4-1-flash-1017 | 35 | 0.825 | 1.6 | 3.67 | 4.45x |
 | mimo-v2-6-pro | 4 | 2.584 | 2.8905 | 11.088 | 4.29x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| deepseek-v4-1-flash-1214 | 48 | 0.695 | 1.1975 | 2.8397 | 4.09x |
