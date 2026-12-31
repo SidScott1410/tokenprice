@@ -1,38 +1,38 @@
 # Price moves, last 7 days
 
-Generated 2026-12-31T06:36:39Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-31T15:21:57Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-24. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
+| baidu | deepseek/deepseek-v4.1-flash-1017 | 3.67 | 0.5505 | -85.0% |
+| baidu | deepseek/deepseek-v4.1-flash-1214 | 1.365 | 0.2925 | -78.6% |
 | morph | z-ai/glm-5.4 | 14.32 | 3.82 | -73.3% |
-| baidu | deepseek/deepseek-v4.1-flash-1214 | 1.365 | 0.39 | -71.4% |
 | primalabs | xiaomi/mimo-v2.6-pro | 18.48 | 5.544 | -70.0% |
-| morph | deepseek/deepseek-v4.1-flash-1017 | 1.68 | 0.553 | -67.1% |
+| morph | deepseek/deepseek-v4.1-flash-1017 | 1.68 | 0.551 | -67.2% |
 | pareto-inference | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.7137 | -63.4% |
+| openrouter | qwen/qwen4-35b-a3b | 1.14 | 0.47 | -58.8% |
+| baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.7948 | -56.1% |
 | morph | deepseek/deepseek-v4.1-flash-1214:batch | 0.434 | 0.2 | -53.9% |
 | morph | deepseek/deepseek-v4.1-flash-1214 | 0.864 | 0.4 | -53.7% |
-| openrouter | cognitivecomputations/dolphin-mistral-24b-venice-edition | 2.9 | 1.45 | -50.0% |
-| venice | cognitivecomputations/dolphin-mistral-24b-venice-edition | 2.9 | 1.45 | -50.0% |
-| venice | tencent/hy4 | 8.337 | 4.1685 | -50.0% |
-| wafer | deepseek/deepseek-v4.1-flash | 1.49 | 0.77 | -48.3% |
-| wafer | deepseek/deepseek-v4.1-flash-1017 | 1.705 | 0.94 | -44.9% |
-| inferencenet | z-ai/glm-5.4 | 13.95 | 8.1 | -41.9% |
-| baseten | openai/gpt-oss-120b | 2.08 | 1.232 | -40.8% |
-| baseten | z-ai/glm-5.3-flash | 2.145 | 1.2705 | -40.8% |
+| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
+| alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.17 | -50.0% |
+| deepseek | deepseek/deepseek-v4.1-flash-1214 | 3.9 | 1.95 | -50.0% |
 
 ## Biggest rises
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| openrouter | deepseek/deepseek-v4.1-flash-1214 | 0.372 | 3.9 | +948.4% |
-| openrouter | ~deepseek/deepseek-flash-latest | 0.372 | 3.9 | +948.4% |
 | openrouter | deepseek/deepseek-v3.2:tee | 1.52 | 15.52 | +921.1% |
 | chutes | deepseek/deepseek-v3.2 | 1.52 | 15.52 | +921.1% |
 | chutes | deepseek/deepseek-v3.2:tee | 1.52 | 15.52 | +921.1% |
 | fireworks | deepseek/deepseek-v4.1-flash-1017 | 0.975 | 5.85 | +500.0% |
+| openrouter | deepseek/deepseek-v4.1-flash-1214 | 0.372 | 1.95 | +424.2% |
+| openrouter | ~deepseek/deepseek-flash-latest | 0.372 | 1.95 | +424.2% |
 | together | deepseek/deepseek-v4.1-flash-1214 | 0.78 | 3.9 | +400.0% |
 | openai | openai/gpt-6-astra | 80.0 | 320.0 | +300.0% |
 | openai | openai/gpt-6-astra-pro | 80.0 | 320.0 | +300.0% |
@@ -76,7 +76,7 @@ Window starts 2026-12-24. Source: [history/](history/).
 - openrouter: qwen/qwen3.6-plus at 6.175
 - alibaba: deepseek/deepseek-v4-pro at 10.92
 
-## Removed listings (118)
+## Removed listings (129)
 
 - alchemy: deepseek/deepseek-v4.1-flash-1214
 - ornn: deepseek/deepseek-v4.1-flash-1214
@@ -117,9 +117,9 @@ Window starts 2026-12-24. Source: [history/](history/).
 | deepseek-v3-2 | 5 | 1.4 | 2.659 | 15.52 | 11.09x |
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
-| deepseek-v4-1-flash-1214 | 48 | 0.51 | 1.1975 | 2.8397 | 5.57x |
 | mimo-v2-6-flash | 4 | 0.49 | 0.98 | 2.65 | 5.41x |
+| deepseek-v4-1-flash-1017 | 35 | 0.795 | 1.55 | 3.9 | 4.91x |
+| deepseek-v4-1-flash-1214 | 48 | 0.51 | 1.128 | 2.5025 | 4.91x |
 | gpt-oss-120b | 16 | 0.547 | 1.276 | 2.6 | 4.75x |
-| deepseek-v4-1-flash-1017 | 35 | 0.825 | 1.6 | 3.67 | 4.45x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
-| deepseek-v4-flash-0731 | 12 | 0.56 | 0.9 | 2.2 | 3.93x |
+| gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
