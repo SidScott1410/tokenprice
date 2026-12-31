@@ -1,6 +1,6 @@
 # Price moves, last 7 days
 
-Generated 2026-12-31T15:21:57Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2026-12-31T21:53:41Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-24. Source: [history/](history/).
 
 ## Biggest cuts
@@ -15,9 +15,9 @@ Window starts 2026-12-24. Source: [history/](history/).
 | pareto-inference | deepseek/deepseek-v4.1-flash-1214 | 1.95 | 0.7137 | -63.4% |
 | openrouter | qwen/qwen4-35b-a3b | 1.14 | 0.47 | -58.8% |
 | baidu | deepseek/deepseek-v4-pro-0813 | 13.2 | 5.7948 | -56.1% |
-| morph | deepseek/deepseek-v4.1-flash-1214:batch | 0.434 | 0.2 | -53.9% |
-| morph | deepseek/deepseek-v4.1-flash-1214 | 0.864 | 0.4 | -53.7% |
+| primeintellect | qwen/qwen3.8-27b | 5.91 | 2.845 | -51.9% |
 | openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| alibaba | deepseek/deepseek-v4-flash-0731 | 3.52 | 1.76 | -50.0% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.17 | -50.0% |
@@ -43,7 +43,7 @@ Window starts 2026-12-24. Source: [history/](history/).
 | fireworks | z-ai/glm-5.3-flash | 0.4125 | 1.65 | +300.0% |
 | openrouter | tencent/hy4.1-flash:tee | 1.95 | 7.8 | +300.0% |
 
-## New listings (131)
+## New listings (137)
 
 - openrouter: deepseek/deepseek-v4-flash-vision-exp at 2.156
 - openrouter: qwen/qwen3.5-35b-a3b at 3.14
@@ -76,7 +76,7 @@ Window starts 2026-12-24. Source: [history/](history/).
 - openrouter: qwen/qwen3.6-plus at 6.175
 - alibaba: deepseek/deepseek-v4-pro at 10.92
 
-## Removed listings (129)
+## Removed listings (130)
 
 - alchemy: deepseek/deepseek-v4.1-flash-1214
 - ornn: deepseek/deepseek-v4.1-flash-1214
@@ -118,8 +118,8 @@ Window starts 2026-12-24. Source: [history/](history/).
 | llama-3-1-8b-instruct | 4 | 0.14 | 0.585 | 0.88 | 6.29x |
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | mimo-v2-6-flash | 4 | 0.49 | 0.98 | 2.65 | 5.41x |
-| deepseek-v4-1-flash-1017 | 35 | 0.795 | 1.55 | 3.9 | 4.91x |
-| deepseek-v4-1-flash-1214 | 48 | 0.51 | 1.128 | 2.5025 | 4.91x |
-| gpt-oss-120b | 16 | 0.547 | 1.276 | 2.6 | 4.75x |
+| gpt-oss-120b | 16 | 0.547 | 1.47 | 2.6 | 4.75x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
+| deepseek-v4-1-flash-1214 | 48 | 0.63 | 1.17 | 2.6 | 4.13x |
+| deepseek-v4-1-flash-1017 | 35 | 0.795 | 1.55 | 3.25 | 4.09x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
