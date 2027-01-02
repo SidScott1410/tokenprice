@@ -1,12 +1,12 @@
 {
- "checked_at": "2027-01-02T00:46:10Z",
- "models": 477,
+ "checked_at": "2027-01-02T07:48:17Z",
+ "models": 478,
  "models_with_spread": 161,
  "providers": 90,
- "read_at": "2027-01-02T00:46:10Z",
- "records": 1977,
+ "read_at": "2027-01-02T07:48:17Z",
+ "records": 1979,
  "top_spread_model": "deepseek-v4-1-flash-1214",
  "top_spread_p90_model": "hy4-1-flash",
  "top_spread_p90_ratio": 17.09,
- "top_spread_ratio": 30.38
+ "top_spread_ratio": 28.9
 }

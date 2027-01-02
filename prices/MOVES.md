@@ -1,19 +1,15 @@
 # Price moves, last 7 days
 
-Generated 2027-01-02T00:46:10Z. Blended = input + 3 x output, USD per M tokens.
+Generated 2027-01-02T07:48:17Z. Blended = input + 3 x output, USD per M tokens.
 Window starts 2026-12-26. Source: [history/](history/).
 
 ## Biggest cuts
 
 | provider | model | from | to | change |
 |---|---|---|---|---|
-| morph | z-ai/glm-5.4 | 14.32 | 3.82 | -73.3% |
-| openrouter | google/gemma-4-26b-a4b-it | 0.75 | 0.282 | -62.4% |
-| primeintellect | google/gemma-4-26b-a4b-it | 0.711 | 0.282 | -60.3% |
-| openrouter | deepseek/deepseek-v4.1-flash | 1.9 | 0.77 | -59.5% |
 | openrouter | qwen/qwen4-35b-a3b | 1.14 | 0.47 | -58.8% |
-| openrouter | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
-| minimax | minimax/minimax-m3.1-flash | 1.95 | 0.975 | -50.0% |
+| morph | deepseek/deepseek-v4.1-flash-1214:batch | 0.558 | 0.25 | -55.2% |
+| morph | deepseek/deepseek-v4.1-flash-1214 | 1.112 | 0.5 | -55.0% |
 | deepseek | deepseek/deepseek-v4-pro-0813 | 13.2 | 6.6 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash | 2.34 | 1.17 | -50.0% |
 | alibaba | deepseek/deepseek-v4.1-flash-1017 | 2.34 | 1.17 | -50.0% |
@@ -22,6 +18,10 @@ Window starts 2026-12-26. Source: [history/](history/).
 | openrouter | cognitivecomputations/dolphin-mistral-24b-venice-edition | 2.9 | 1.45 | -50.0% |
 | venice | cognitivecomputations/dolphin-mistral-24b-venice-edition | 2.9 | 1.45 | -50.0% |
 | venice | tencent/hy4 | 8.337 | 4.1685 | -50.0% |
+| primalabs | xiaomi/mimo-v2.6-pro | 11.088 | 5.544 | -50.0% |
+| ionstream | z-ai/glm-5.3-flash | 0.82 | 0.41 | -50.0% |
+| openrouter | river/river-1-base | 16.0 | 8.0 | -50.0% |
+| river | river/river-1-base | 16.0 | 8.0 | -50.0% |
 
 ## Biggest rises
 
@@ -43,7 +43,7 @@ Window starts 2026-12-26. Source: [history/](history/).
 | openai | openai/gpt-6.1-sol | 16.0 | 64.0 | +300.0% |
 | openai | openai/gpt-6.1-sol-pro | 16.0 | 64.0 | +300.0% |
 
-## New listings (122)
+## New listings (132)
 
 - openrouter: qwen/qwen3.5-397b-a17b at 11.3
 - confidential-ai: deepseek/deepseek-v4.1-flash-1017 at 3.51
@@ -76,7 +76,7 @@ Window starts 2026-12-26. Source: [history/](history/).
 - chutes: qwen/qwen3-vl-30b-a3b-instruct:tee at 2.12
 - openrouter: deepseek/deepseek-v4.1-flash-1017:tee at 3.9
 
-## Removed listings (102)
+## Removed listings (111)
 
 - together: reflection/beam-1.0-501b-a23b
 - tenstorrent: deepseek/deepseek-v4.1-flash-1017
@@ -119,7 +119,7 @@ Window starts 2026-12-26. Source: [history/](history/).
 | glm-5-3-flash:batch | 3 | 0.227 | 0.59 | 1.32 | 5.81x |
 | mimo-v2-6-flash | 4 | 0.49 | 0.98 | 2.65 | 5.41x |
 | gpt-oss-120b | 16 | 0.547 | 1.46 | 2.6 | 4.75x |
-| deepseek-v4-1-flash-1017 | 35 | 0.825 | 1.56 | 3.9 | 4.73x |
+| deepseek-v4-1-flash-1017 | 35 | 0.855 | 1.6 | 3.9 | 4.56x |
 | deepseek-v4-1-flash-1214 | 48 | 0.6 | 1.1975 | 2.6 | 4.33x |
 | gemma-3-12b-it | 2 | 0.4 | 1.05 | 1.7 | 4.25x |
 | gpt-oss-20b | 9 | 0.288 | 0.48 | 1.1 | 3.82x |
