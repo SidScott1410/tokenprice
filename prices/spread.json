@@ -352,15 +352,15 @@
   },
   "deepseek-v4-1-flash-1017": {
    "cheapest": "baidu",
-   "dearest": "baseten",
-   "max_blended_per_m": 5.07,
-   "median_blended_per_m": 1.555,
-   "median_x": 2.12,
+   "dearest": "parasail",
+   "max_blended_per_m": 3.9,
+   "median_blended_per_m": 1.56,
+   "median_x": 2.13,
    "min_blended_per_m": 0.734,
-   "n": 34,
+   "n": 35,
    "p10_blended_per_m": 0.825,
    "p90_blended_per_m": 3.9,
-   "ratio": 6.91,
+   "ratio": 5.31,
    "ratio_p90": 5.31,
    "ratio_p90_p10": 4.73
   },
@@ -382,29 +382,29 @@
    "cheapest": "baidu",
    "dearest": "inferact-vllm",
    "max_blended_per_m": 11.85,
-   "median_blended_per_m": 1.17,
-   "median_x": 3.0,
+   "median_blended_per_m": 1.1975,
+   "median_x": 3.07,
    "min_blended_per_m": 0.39,
    "n": 48,
-   "p10_blended_per_m": 0.597,
-   "p90_blended_per_m": 2.5025,
+   "p10_blended_per_m": 0.6,
+   "p90_blended_per_m": 2.6,
    "ratio": 30.38,
-   "ratio_p90": 6.42,
-   "ratio_p90_p10": 4.19
+   "ratio_p90": 6.67,
+   "ratio_p90_p10": 4.33
   },
   "deepseek-v4-1-flash-1214:batch": {
    "cheapest": "morph",
    "dearest": "sail-research",
    "max_blended_per_m": 0.5,
-   "median_blended_per_m": 0.3755,
-   "median_x": 1.5,
-   "min_blended_per_m": 0.251,
+   "median_blended_per_m": 0.4215,
+   "median_x": 1.23,
+   "min_blended_per_m": 0.343,
    "n": 2,
-   "p10_blended_per_m": 0.251,
+   "p10_blended_per_m": 0.343,
    "p90_blended_per_m": 0.5,
-   "ratio": 1.99,
-   "ratio_p90": 1.99,
-   "ratio_p90_p10": 1.99
+   "ratio": 1.46,
+   "ratio_p90": 1.46,
+   "ratio_p90_p10": 1.46
   },
   "deepseek-v4-1-flash-1214:tee": {
    "cheapest": "confidential-ai",
@@ -785,18 +785,18 @@
    "ratio_p90_p10": 1.47
   },
   "gemma-4-26b-a4b-it": {
-   "cheapest": "darkbloom",
+   "cheapest": "primeintellect",
    "dearest": "google",
    "max_blended_per_m": 1.95,
-   "median_blended_per_m": 0.82,
-   "median_x": 2.08,
-   "min_blended_per_m": 0.3945,
-   "n": 16,
-   "p10_blended_per_m": 0.7085,
+   "median_blended_per_m": 0.84,
+   "median_x": 2.98,
+   "min_blended_per_m": 0.282,
+   "n": 15,
+   "p10_blended_per_m": 0.3945,
    "p90_blended_per_m": 1.34,
-   "ratio": 4.94,
-   "ratio_p90": 3.4,
-   "ratio_p90_p10": 1.89
+   "ratio": 6.91,
+   "ratio_p90": 4.75,
+   "ratio_p90_p10": 3.4
   },
   "gemma-4-26b-a4b-it:tee": {
    "cheapest": "cohere",
@@ -903,26 +903,26 @@
    "median_blended_per_m": 9.75,
    "median_x": 2.67,
    "min_blended_per_m": 3.65,
-   "n": 28,
-   "p10_blended_per_m": 5.93,
+   "n": 29,
+   "p10_blended_per_m": 5.0,
    "p90_blended_per_m": 14.6,
    "ratio": 4.8,
    "ratio_p90": 4.0,
-   "ratio_p90_p10": 2.46
+   "ratio_p90_p10": 2.92
   },
   "glm-5-3-flash": {
-   "cheapest": "fireworks",
+   "cheapest": "ionstream",
    "dearest": "morph",
    "max_blended_per_m": 4.3,
-   "median_blended_per_m": 1.325,
-   "median_x": 3.21,
-   "min_blended_per_m": 0.4125,
-   "n": 36,
-   "p10_blended_per_m": 0.794,
-   "p90_blended_per_m": 2.05,
-   "ratio": 10.42,
-   "ratio_p90": 4.97,
-   "ratio_p90_p10": 2.58
+   "median_blended_per_m": 1.32,
+   "median_x": 3.22,
+   "min_blended_per_m": 0.41,
+   "n": 37,
+   "p10_blended_per_m": 0.7635,
+   "p90_blended_per_m": 1.66,
+   "ratio": 10.49,
+   "ratio_p90": 4.05,
+   "ratio_p90_p10": 2.17
   },
   "glm-5-3-flash:batch": {
    "cheapest": "together",
@@ -1432,8 +1432,8 @@
    "cheapest": "near-ai",
    "dearest": "sambanova",
    "max_blended_per_m": 2.99,
-   "median_blended_per_m": 1.276,
-   "median_x": 2.66,
+   "median_blended_per_m": 1.46,
+   "median_x": 3.04,
    "min_blended_per_m": 0.48,
    "n": 16,
    "p10_blended_per_m": 0.547,
@@ -2108,11 +2108,11 @@
    "median_x": 1.56,
    "min_blended_per_m": 3.325,
    "n": 22,
-   "p10_blended_per_m": 3.937,
+   "p10_blended_per_m": 3.95,
    "p90_blended_per_m": 8.075,
    "ratio": 3.02,
    "ratio_p90": 2.43,
-   "ratio_p90_p10": 2.05
+   "ratio_p90_p10": 2.04
   },
   "qwen3-8-27b:tee": {
    "cheapest": "cohere",
@@ -2255,5 +2255,5 @@
    "ratio_p90_p10": 1.0
   }
  },
- "read_at": "2027-01-01T18:55:33Z"
+ "read_at": "2027-01-02T00:46:10Z"
 }
